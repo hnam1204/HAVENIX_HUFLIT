@@ -1,0 +1,529 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="ShopPAModel" Alias="Self" annotation:UseStrongSpatialTypes="false" xmlns:annotation="http://schemas.microsoft.com/ado/2009/02/edm/annotation" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm">
+  <EntityType Name="Cart">
+    <Key>
+      <PropertyRef Name="CartID" />
+    </Key>
+    <Property Name="CartID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="UserID" Type="Int32" />
+    <Property Name="CreatedAt" Type="DateTime" Precision="3" />
+    <NavigationProperty Name="Users" Relationship="Self.FK__Cart__UserID__20C1E124" FromRole="Cart" ToRole="Users" />
+    <NavigationProperty Name="CartItems" Relationship="Self.FK__CartItems__CartI__25869641" FromRole="Cart" ToRole="CartItems" />
+  </EntityType>
+  <EntityType Name="CartItems">
+    <Key>
+      <PropertyRef Name="CartItemID" />
+    </Key>
+    <Property Name="CartItemID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="CartID" Type="Int32" Nullable="false" />
+    <Property Name="ProductID" Type="Int32" Nullable="false" />
+    <Property Name="Quantity" Type="Int32" Nullable="false" />
+    <Property Name="Price" Type="Decimal" Precision="10" Scale="2" Nullable="false" />
+    <Property Name="CreatedAt" Type="DateTime" Precision="3" />
+    <NavigationProperty Name="Cart" Relationship="Self.FK__CartItems__CartI__25869641" FromRole="CartItems" ToRole="Cart" />
+    <NavigationProperty Name="Products" Relationship="Self.FK__CartItems__Produ__267ABA7A" FromRole="CartItems" ToRole="Products" />
+  </EntityType>
+  <EntityType Name="Inventory">
+    <Key>
+      <PropertyRef Name="InventoryID" />
+    </Key>
+    <Property Name="InventoryID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ProductID" Type="Int32" Nullable="false" />
+    <Property Name="Quantity" Type="Int32" />
+    <Property Name="LastUpdated" Type="DateTime" Precision="3" />
+    <NavigationProperty Name="Products" Relationship="Self.FK__Inventory__Produ__1CF15040" FromRole="Inventory" ToRole="Products" />
+  </EntityType>
+  <EntityType Name="OrderDetails">
+    <Key>
+      <PropertyRef Name="OrderDetailID" />
+    </Key>
+    <Property Name="OrderDetailID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="OrderID" Type="Int32" />
+    <Property Name="ProductID" Type="Int32" />
+    <Property Name="Quantity" Type="Int32" />
+    <Property Name="Price" Type="Decimal" Precision="10" Scale="2" />
+    <NavigationProperty Name="Orders" Relationship="Self.FK__OrderDeta__Order__2E1BDC42" FromRole="OrderDetails" ToRole="Orders" />
+    <NavigationProperty Name="Products" Relationship="Self.FK__OrderDeta__Produ__2F10007B" FromRole="OrderDetails" ToRole="Products" />
+    <Property Name="Size" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+  </EntityType>
+  <EntityType Name="Orders">
+    <Key>
+      <PropertyRef Name="OrderID" />
+    </Key>
+    <Property Name="OrderID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="UserID" Type="Int32" />
+    <Property Name="OrderDate" Type="DateTime" Precision="3" />
+    <Property Name="TotalAmount" Type="Decimal" Precision="10" Scale="2" />
+    <Property Name="Status" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="OrderDetails" Relationship="Self.FK__OrderDeta__Order__2E1BDC42" FromRole="Orders" ToRole="OrderDetails" />
+    <NavigationProperty Name="Users" Relationship="Self.FK__Orders__UserID__2B3F6F97" FromRole="Orders" ToRole="Users" />
+    <Property Name="PaymentMethod" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+    <Property Name="CustomerName" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+    <Property Name="Email" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="Phone" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+    <Property Name="Address" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="Note" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="OrderHistory" Relationship="ShopPAModel.FK__OrderHist__Order__03F0984C" FromRole="Orders" ToRole="OrderHistory" />
+    <Property Name="UpdatedAt" Type="DateTime" Precision="3" />
+  </EntityType>
+  <EntityType Name="Products">
+    <Key>
+      <PropertyRef Name="ProductID" />
+    </Key>
+    <Property Name="ProductID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="ProductName" Type="String" MaxLength="200" Unicode="true" Nullable="false" FixedLength="false" />
+    <Property Name="Description" Type="String" MaxLength="Max" Unicode="true" FixedLength="false" />
+    <Property Name="Price" Type="Decimal" Precision="10" Scale="2" Nullable="false" />
+    <Property Name="ImageURL" Type="String" MaxLength="255" Unicode="true" FixedLength="false" />
+    <Property Name="CreatedAt" Type="DateTime" Precision="3" />
+    <Property Name="UpdatedAt" Type="DateTime" Precision="3" />
+    <!-- CHỈ GIỮ 1 DÒNG DƯỚI NÀY -->
+    <Property Name="Category" Type="String" MaxLength="100" Unicode="true" FixedLength="false" />
+    <NavigationProperty Name="CartItems" Relationship="Self.FK__CartItems__Produ__267ABA7A" FromRole="Products" ToRole="CartItems" />
+    <NavigationProperty Name="Inventory" Relationship="Self.FK__Inventory__Produ__1CF15040" FromRole="Products" ToRole="Inventory" />
+    <NavigationProperty Name="OrderDetails" Relationship="Self.FK__OrderDeta__Produ__2F10007B" FromRole="Products" ToRole="OrderDetails" />
+  </EntityType>
+  <EntityType Name="UserInfo">
+    <Key>
+      <PropertyRef Name="InfoID" />
+    </Key>
+    <Property Name="InfoID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="UserID" Type="Int32" />
+    <Property Name="FullName" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+    <Property Name="Phone" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+    <Property Name="Address" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="City" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+    <NavigationProperty Name="Users" Relationship="Self.FK__UserInfo__UserID__15502E78" FromRole="UserInfo" ToRole="Users" />
+    <Property Name="PaymentMethod" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+  </EntityType>
+  <EntityType Name="Users">
+    <Key>
+      <PropertyRef Name="UserID" />
+    </Key>
+    <Property Name="UserID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="UserName" Type="String" MaxLength="100" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Email" Type="String" MaxLength="150" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="PasswordHash" Type="String" MaxLength="255" FixedLength="false" Unicode="true" Nullable="false" />
+    <Property Name="Role" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="CreatedAt" Type="DateTime" Precision="3" />
+    <NavigationProperty Name="Cart" Relationship="Self.FK__Cart__UserID__20C1E124" FromRole="Users" ToRole="Cart" />
+    <NavigationProperty Name="Orders" Relationship="Self.FK__Orders__UserID__2B3F6F97" FromRole="Users" ToRole="Orders" />
+    <NavigationProperty Name="UserInfo" Relationship="Self.FK__UserInfo__UserID__15502E78" FromRole="Users" ToRole="UserInfo" />
+    <Property Name="IsActive" Type="Boolean" />
+    <Property Name="LastLogin" Type="DateTime" Precision="3" />
+    <Property Name="UpdatedAt" Type="DateTime" Precision="3" />
+    <NavigationProperty Name="passwordreset" Relationship="ShopPAModel.FK__passwordr__useri__7849DB76" FromRole="Users" ToRole="passwordreset" />
+  </EntityType>
+  <Association Name="FK__Cart__UserID__20C1E124">
+    <End Role="Users" Type="Self.Users" Multiplicity="0..1" />
+    <End Role="Cart" Type="Self.Cart" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Users">
+        <PropertyRef Name="UserID" />
+      </Principal>
+      <Dependent Role="Cart">
+        <PropertyRef Name="UserID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__CartItems__CartI__25869641">
+    <End Role="Cart" Type="Self.Cart" Multiplicity="1" />
+    <End Role="CartItems" Type="Self.CartItems" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Cart">
+        <PropertyRef Name="CartID" />
+      </Principal>
+      <Dependent Role="CartItems">
+        <PropertyRef Name="CartID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__CartItems__Produ__267ABA7A">
+    <End Role="Products" Type="Self.Products" Multiplicity="1" />
+    <End Role="CartItems" Type="Self.CartItems" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Products">
+        <PropertyRef Name="ProductID" />
+      </Principal>
+      <Dependent Role="CartItems">
+        <PropertyRef Name="ProductID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Inventory__Produ__1CF15040">
+    <End Role="Products" Type="Self.Products" Multiplicity="1" />
+    <End Role="Inventory" Type="Self.Inventory" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Products">
+        <PropertyRef Name="ProductID" />
+      </Principal>
+      <Dependent Role="Inventory">
+        <PropertyRef Name="ProductID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__OrderDeta__Order__2E1BDC42">
+    <End Role="Orders" Type="Self.Orders" Multiplicity="0..1" />
+    <End Role="OrderDetails" Type="Self.OrderDetails" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Orders">
+        <PropertyRef Name="OrderID" />
+      </Principal>
+      <Dependent Role="OrderDetails">
+        <PropertyRef Name="OrderID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__OrderDeta__Produ__2F10007B">
+    <End Role="Products" Type="Self.Products" Multiplicity="0..1" />
+    <End Role="OrderDetails" Type="Self.OrderDetails" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Products">
+        <PropertyRef Name="ProductID" />
+      </Principal>
+      <Dependent Role="OrderDetails">
+        <PropertyRef Name="ProductID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__Orders__UserID__2B3F6F97">
+    <End Role="Users" Type="Self.Users" Multiplicity="0..1" />
+    <End Role="Orders" Type="Self.Orders" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Users">
+        <PropertyRef Name="UserID" />
+      </Principal>
+      <Dependent Role="Orders">
+        <PropertyRef Name="UserID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK__UserInfo__UserID__15502E78">
+    <End Role="Users" Type="Self.Users" Multiplicity="0..1" />
+    <End Role="UserInfo" Type="Self.UserInfo" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Users">
+        <PropertyRef Name="UserID" />
+      </Principal>
+      <Dependent Role="UserInfo">
+        <PropertyRef Name="UserID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityContainer Name="ShopPAEntities1" annotation:LazyLoadingEnabled="true">
+    <EntitySet Name="Cart" EntityType="Self.Cart" />
+    <EntitySet Name="CartItems" EntityType="Self.CartItems" />
+    <EntitySet Name="Inventory" EntityType="Self.Inventory" />
+    <EntitySet Name="OrderDetails" EntityType="Self.OrderDetails" />
+    <EntitySet Name="Orders" EntityType="Self.Orders" />
+    <EntitySet Name="Products" EntityType="Self.Products" />
+    <EntitySet Name="UserInfo" EntityType="Self.UserInfo" />
+    <EntitySet Name="Users" EntityType="Self.Users" />
+    <AssociationSet Name="FK__Cart__UserID__20C1E124" Association="Self.FK__Cart__UserID__20C1E124">
+      <End Role="Users" EntitySet="Users" />
+      <End Role="Cart" EntitySet="Cart" />
+    </AssociationSet>
+    <AssociationSet Name="FK__CartItems__CartI__25869641" Association="Self.FK__CartItems__CartI__25869641">
+      <End Role="Cart" EntitySet="Cart" />
+      <End Role="CartItems" EntitySet="CartItems" />
+    </AssociationSet>
+    <AssociationSet Name="FK__CartItems__Produ__267ABA7A" Association="Self.FK__CartItems__Produ__267ABA7A">
+      <End Role="Products" EntitySet="Products" />
+      <End Role="CartItems" EntitySet="CartItems" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Inventory__Produ__1CF15040" Association="Self.FK__Inventory__Produ__1CF15040">
+      <End Role="Products" EntitySet="Products" />
+      <End Role="Inventory" EntitySet="Inventory" />
+    </AssociationSet>
+    <AssociationSet Name="FK__OrderDeta__Order__2E1BDC42" Association="Self.FK__OrderDeta__Order__2E1BDC42">
+      <End Role="Orders" EntitySet="Orders" />
+      <End Role="OrderDetails" EntitySet="OrderDetails" />
+    </AssociationSet>
+    <AssociationSet Name="FK__OrderDeta__Produ__2F10007B" Association="Self.FK__OrderDeta__Produ__2F10007B">
+      <End Role="Products" EntitySet="Products" />
+      <End Role="OrderDetails" EntitySet="OrderDetails" />
+    </AssociationSet>
+    <AssociationSet Name="FK__Orders__UserID__2B3F6F97" Association="Self.FK__Orders__UserID__2B3F6F97">
+      <End Role="Users" EntitySet="Users" />
+      <End Role="Orders" EntitySet="Orders" />
+    </AssociationSet>
+    <AssociationSet Name="FK__UserInfo__UserID__15502E78" Association="Self.FK__UserInfo__UserID__15502E78">
+      <End Role="Users" EntitySet="Users" />
+      <End Role="UserInfo" EntitySet="UserInfo" />
+    </AssociationSet>
+    <EntitySet Name="AdminActivityLog" EntityType="ShopPAModel.AdminActivityLog" />
+    <EntitySet Name="OrderHistory" EntityType="ShopPAModel.OrderHistory" />
+    <AssociationSet Name="FK__OrderHist__Order__03F0984C" Association="ShopPAModel.FK__OrderHist__Order__03F0984C">
+      <End Role="Orders" EntitySet="Orders" />
+      <End Role="OrderHistory" EntitySet="OrderHistory" />
+    </AssociationSet>
+    <EntitySet Name="vw_AdminOrderOverview" EntityType="ShopPAModel.vw_AdminOrderOverview" />
+    <EntitySet Name="vw_AdminProductInventory" EntityType="ShopPAModel.vw_AdminProductInventory" />
+    <EntitySet Name="vw_AdminProductSales" EntityType="ShopPAModel.vw_AdminProductSales" />
+    <FunctionImport Name="sp_AdminAddProduct" ReturnType="Collection(ShopPAModel.sp_AdminAddProduct_Result)">
+      <Parameter Name="ProductName" Mode="In" Type="String" />
+      <Parameter Name="Description" Mode="In" Type="String" />
+      <Parameter Name="Price" Mode="In" Type="Decimal" />
+      <Parameter Name="ImageURL" Mode="In" Type="String" />
+      <Parameter Name="InitialStock" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="sp_AdminCancelOrder" ReturnType="Collection(String)">
+      <Parameter Name="OrderID" Mode="In" Type="Int32" />
+      <Parameter Name="Reason" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="sp_AdminDeleteProduct" ReturnType="Collection(String)">
+      <Parameter Name="ProductID" Mode="In" Type="Int32" />
+      <Parameter Name="ForceDelete" Mode="In" Type="Boolean" />
+    </FunctionImport>
+    <FunctionImport Name="sp_AdminGetDashboard" ReturnType="Collection(ShopPAModel.sp_AdminGetDashboard_Result)">
+      <Parameter Name="FromDate" Mode="In" Type="DateTime" />
+      <Parameter Name="ToDate" Mode="In" Type="DateTime" />
+    </FunctionImport>
+    <FunctionImport Name="sp_AdminGetOrderDetails" ReturnType="Collection(ShopPAModel.sp_AdminGetOrderDetails_Result)">
+      <Parameter Name="OrderID" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="sp_AdminGetUsers" ReturnType="Collection(ShopPAModel.sp_AdminGetUsers_Result)">
+      <Parameter Name="Role" Mode="In" Type="String" />
+      <Parameter Name="IsActive" Mode="In" Type="Boolean" />
+      <Parameter Name="SearchText" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="sp_AdminLowStockAlert" ReturnType="Collection(ShopPAModel.sp_AdminLowStockAlert_Result)">
+      <Parameter Name="Threshold" Mode="In" Type="Int32" />
+    </FunctionImport>
+    <FunctionImport Name="sp_AdminRevenueReport" ReturnType="Collection(ShopPAModel.sp_AdminRevenueReport_Result)">
+      <Parameter Name="FromDate" Mode="In" Type="DateTime" />
+      <Parameter Name="ToDate" Mode="In" Type="DateTime" />
+      <Parameter Name="GroupBy" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="sp_AdminSearchOrders" ReturnType="Collection(ShopPAModel.sp_AdminSearchOrders_Result)">
+      <Parameter Name="SearchText" Mode="In" Type="String" />
+      <Parameter Name="Status" Mode="In" Type="String" />
+      <Parameter Name="FromDate" Mode="In" Type="DateTime" />
+      <Parameter Name="ToDate" Mode="In" Type="DateTime" />
+      <Parameter Name="MinAmount" Mode="In" Type="Decimal" />
+      <Parameter Name="MaxAmount" Mode="In" Type="Decimal" />
+    </FunctionImport>
+    <FunctionImport Name="sp_AdminUpdateInventory" ReturnType="Collection(String)">
+      <Parameter Name="ProductID" Mode="In" Type="Int32" />
+      <Parameter Name="Quantity" Mode="In" Type="Int32" />
+      <Parameter Name="Adjustment" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="sp_AdminUpdateOrderStatus" ReturnType="Collection(String)">
+      <Parameter Name="OrderID" Mode="In" Type="Int32" />
+      <Parameter Name="Status" Mode="In" Type="String" />
+      <Parameter Name="Note" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="sp_AdminUpdateProduct" ReturnType="Collection(String)">
+      <Parameter Name="ProductID" Mode="In" Type="Int32" />
+      <Parameter Name="ProductName" Mode="In" Type="String" />
+      <Parameter Name="Description" Mode="In" Type="String" />
+      <Parameter Name="Price" Mode="In" Type="Decimal" />
+      <Parameter Name="ImageURL" Mode="In" Type="String" />
+    </FunctionImport>
+    <FunctionImport Name="sp_AdminUpdateUser" ReturnType="Collection(String)">
+      <Parameter Name="UserID" Mode="In" Type="Int32" />
+      <Parameter Name="Role" Mode="In" Type="String" />
+      <Parameter Name="IsActive" Mode="In" Type="Boolean" />
+    </FunctionImport>
+    <EntitySet Name="category" EntityType="ShopPAModel.category" />
+    <EntitySet Name="passwordreset" EntityType="ShopPAModel.passwordreset" />
+    <AssociationSet Name="FK__passwordr__useri__7849DB76" Association="ShopPAModel.FK__passwordr__useri__7849DB76">
+      <End Role="Users" EntitySet="Users" />
+      <End Role="passwordreset" EntitySet="passwordreset" />
+    </AssociationSet>
+  </EntityContainer>
+  <EntityType Name="AdminActivityLog">
+    <Key>
+      <PropertyRef Name="LogID" />
+    </Key>
+    <Property Name="LogID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="AdminUser" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+    <Property Name="Action" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Target" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+    <Property Name="Description" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="CreatedAt" Type="DateTime" Precision="3" />
+  </EntityType>
+  <EntityType Name="OrderHistory">
+    <Key>
+      <PropertyRef Name="HistoryID" />
+    </Key>
+    <Property Name="HistoryID" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="OrderID" Type="Int32" Nullable="false" />
+    <Property Name="Status" Type="String" Nullable="false" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Note" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="UpdatedAt" Type="DateTime" Precision="3" />
+    <NavigationProperty Name="Orders" Relationship="ShopPAModel.FK__OrderHist__Order__03F0984C" FromRole="OrderHistory" ToRole="Orders" />
+  </EntityType>
+  <Association Name="FK__OrderHist__Order__03F0984C">
+    <End Type="ShopPAModel.Orders" Role="Orders" Multiplicity="1" />
+    <End Type="ShopPAModel.OrderHistory" Role="OrderHistory" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Orders">
+        <PropertyRef Name="OrderID" />
+      </Principal>
+      <Dependent Role="OrderHistory">
+        <PropertyRef Name="OrderID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <EntityType Name="vw_AdminOrderOverview">
+    <Key>
+      <PropertyRef Name="OrderID" />
+      <PropertyRef Name="UserName" />
+      <PropertyRef Name="UserEmail" />
+    </Key>
+    <Property Name="OrderID" Type="Int32" Nullable="false" />
+    <Property Name="OrderDate" Type="DateTime" Precision="3" />
+    <Property Name="UserName" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="true" />
+    <Property Name="UserEmail" Type="String" Nullable="false" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="CustomerName" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+    <Property Name="OrderEmail" Type="String" MaxLength="150" FixedLength="false" Unicode="true" />
+    <Property Name="Phone" Type="String" MaxLength="20" FixedLength="false" Unicode="true" />
+    <Property Name="Address" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="TotalAmount" Type="Decimal" Precision="10" Scale="2" />
+    <Property Name="PaymentMethod" Type="String" MaxLength="100" FixedLength="false" Unicode="true" />
+    <Property Name="Status" Type="String" MaxLength="50" FixedLength="false" Unicode="true" />
+    <Property Name="Note" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="TotalItems" Type="Int32" />
+    <Property Name="TotalQuantity" Type="Int32" />
+  </EntityType>
+  <EntityType Name="vw_AdminProductInventory">
+    <Key>
+      <PropertyRef Name="ProductID" />
+      <PropertyRef Name="ProductName" />
+      <PropertyRef Name="Price" />
+      <PropertyRef Name="StockQuantity" />
+      <PropertyRef Name="StockStatus" />
+    </Key>
+    <Property Name="ProductID" Type="Int32" Nullable="false" />
+    <Property Name="ProductName" Type="String" Nullable="false" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="Description" Type="String" MaxLength="Max" FixedLength="false" Unicode="true" />
+    <Property Name="Price" Type="Decimal" Nullable="false" Precision="10" Scale="2" />
+    <Property Name="ImageURL" Type="String" MaxLength="255" FixedLength="false" Unicode="true" />
+    <Property Name="StockQuantity" Type="Int32" Nullable="false" />
+    <Property Name="LastStockUpdate" Type="DateTime" Precision="3" />
+    <Property Name="CreatedAt" Type="DateTime" Precision="3" />
+    <Property Name="UpdatedAt" Type="DateTime" Precision="3" />
+    <Property Name="StockStatus" Type="String" Nullable="false" MaxLength="8" FixedLength="false" Unicode="true" />
+  </EntityType>
+  <EntityType Name="vw_AdminProductSales">
+    <Key>
+      <PropertyRef Name="ProductID" />
+      <PropertyRef Name="ProductName" />
+      <PropertyRef Name="Price" />
+      <PropertyRef Name="CurrentStock" />
+    </Key>
+    <Property Name="ProductID" Type="Int32" Nullable="false" />
+    <Property Name="ProductName" Type="String" Nullable="false" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="Price" Type="Decimal" Nullable="false" Precision="10" Scale="2" />
+    <Property Name="TotalOrders" Type="Int32" />
+    <Property Name="TotalQuantitySold" Type="Int32" />
+    <Property Name="TotalRevenue" Type="Decimal" Precision="38" Scale="2" />
+    <Property Name="AvgPrice" Type="Decimal" Precision="38" Scale="6" />
+    <Property Name="CurrentStock" Type="Int32" Nullable="false" />
+  </EntityType>
+  <ComplexType Name="sp_AdminAddProduct_Result">
+    <Property Type="Int32" Name="ProductID" Nullable="true" />
+    <Property Type="String" Name="Message" Nullable="false" MaxLength="26" />
+  </ComplexType>
+  <ComplexType Name="sp_AdminGetDashboard_Result">
+    <Property Type="Int32" Name="TotalOrders" Nullable="true" />
+    <Property Type="Decimal" Name="TotalRevenue" Nullable="true" Precision="38" Scale="2" />
+    <Property Type="Decimal" Name="AvgOrderValue" Nullable="true" Precision="38" Scale="6" />
+    <Property Type="Int32" Name="PendingOrders" Nullable="true" />
+    <Property Type="Int32" Name="CompletedOrders" Nullable="true" />
+    <Property Type="Int32" Name="CanceledOrders" Nullable="true" />
+  </ComplexType>
+  <ComplexType Name="sp_AdminGetOrderDetails_Result">
+    <Property Type="Int32" Name="OrderID" Nullable="false" />
+    <Property Type="DateTime" Name="OrderDate" Nullable="true" Precision="23" />
+    <Property Type="String" Name="CustomerName" Nullable="true" MaxLength="100" />
+    <Property Type="String" Name="Email" Nullable="true" MaxLength="150" />
+    <Property Type="String" Name="Phone" Nullable="true" MaxLength="20" />
+    <Property Type="String" Name="Address" Nullable="true" MaxLength="255" />
+    <Property Type="Decimal" Name="TotalAmount" Nullable="true" Precision="10" Scale="2" />
+    <Property Type="String" Name="PaymentMethod" Nullable="true" MaxLength="100" />
+    <Property Type="String" Name="Status" Nullable="true" MaxLength="50" />
+    <Property Type="String" Name="Note" Nullable="true" MaxLength="255" />
+    <Property Type="String" Name="UserName" Nullable="false" MaxLength="100" />
+    <Property Type="String" Name="UserEmail" Nullable="false" MaxLength="150" />
+  </ComplexType>
+  <ComplexType Name="sp_AdminGetUsers_Result">
+    <Property Type="Int32" Name="UserID" Nullable="false" />
+    <Property Type="String" Name="UserName" Nullable="false" MaxLength="100" />
+    <Property Type="String" Name="Email" Nullable="false" MaxLength="150" />
+    <Property Type="String" Name="Role" Nullable="true" MaxLength="50" />
+    <Property Type="Boolean" Name="IsActive" Nullable="true" />
+    <Property Type="DateTime" Name="LastLogin" Nullable="true" Precision="23" />
+    <Property Type="DateTime" Name="CreatedAt" Nullable="true" Precision="23" />
+    <Property Type="String" Name="FullName" Nullable="true" MaxLength="100" />
+    <Property Type="String" Name="Phone" Nullable="true" MaxLength="20" />
+    <Property Type="String" Name="Address" Nullable="true" MaxLength="255" />
+    <Property Type="String" Name="City" Nullable="true" MaxLength="100" />
+    <Property Type="Int32" Name="TotalOrders" Nullable="true" />
+    <Property Type="Decimal" Name="TotalSpent" Nullable="true" Precision="38" Scale="2" />
+  </ComplexType>
+  <ComplexType Name="sp_AdminLowStockAlert_Result">
+    <Property Type="Int32" Name="ProductID" Nullable="false" />
+    <Property Type="String" Name="ProductName" Nullable="false" MaxLength="200" />
+    <Property Type="Int32" Name="CurrentStock" Nullable="true" />
+    <Property Type="Int32" Name="Threshold" Nullable="true" />
+    <Property Type="String" Name="AlertLevel" Nullable="true" MaxLength="11" />
+  </ComplexType>
+  <ComplexType Name="sp_AdminRevenueReport_Result">
+    <Property Type="DateTime" Name="ReportDate" Nullable="true" />
+    <Property Type="Int32" Name="TotalOrders" Nullable="true" />
+    <Property Type="Decimal" Name="TotalRevenue" Nullable="true" Precision="38" Scale="2" />
+    <Property Type="Decimal" Name="AvgOrderValue" Nullable="true" Precision="38" Scale="6" />
+  </ComplexType>
+  <ComplexType Name="sp_AdminSearchOrders_Result">
+    <Property Type="Int32" Name="OrderID" Nullable="false" />
+    <Property Type="DateTime" Name="OrderDate" Nullable="true" Precision="23" />
+    <Property Type="String" Name="UserName" Nullable="false" MaxLength="100" />
+    <Property Type="String" Name="UserEmail" Nullable="false" MaxLength="150" />
+    <Property Type="String" Name="CustomerName" Nullable="true" MaxLength="100" />
+    <Property Type="String" Name="OrderEmail" Nullable="true" MaxLength="150" />
+    <Property Type="String" Name="Phone" Nullable="true" MaxLength="20" />
+    <Property Type="String" Name="Address" Nullable="true" MaxLength="255" />
+    <Property Type="Decimal" Name="TotalAmount" Nullable="true" Precision="10" Scale="2" />
+    <Property Type="String" Name="PaymentMethod" Nullable="true" MaxLength="100" />
+    <Property Type="String" Name="Status" Nullable="true" MaxLength="50" />
+    <Property Type="String" Name="Note" Nullable="true" MaxLength="255" />
+    <Property Type="Int32" Name="TotalItems" Nullable="true" />
+    <Property Type="Int32" Name="TotalQuantity" Nullable="true" />
+  </ComplexType>
+  <EntityType Name="category">
+    <Key>
+      <PropertyRef Name="categoryid" />
+    </Key>
+    <Property Name="categoryid" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="categoryname" Type="String" Nullable="false" MaxLength="100" FixedLength="false" Unicode="true" />
+    <Property Name="createdat" Type="DateTime" Precision="3" />
+  </EntityType>
+  <EntityType Name="passwordreset">
+    <Key>
+      <PropertyRef Name="resetid" />
+    </Key>
+    <Property Name="resetid" Type="Int32" Nullable="false" annotation:StoreGeneratedPattern="Identity" />
+    <Property Name="userid" Type="Int32" Nullable="false" />
+    <Property Name="token" Type="String" Nullable="false" MaxLength="200" FixedLength="false" Unicode="true" />
+    <Property Name="expiresat" Type="DateTime" Nullable="false" Precision="3" />
+    <Property Name="isused" Type="Boolean" />
+    <Property Name="createdat" Type="DateTime" Precision="3" />
+    <NavigationProperty Name="Users" Relationship="ShopPAModel.FK__passwordr__useri__7849DB76" FromRole="passwordreset" ToRole="Users" />
+  </EntityType>
+  <Association Name="FK__passwordr__useri__7849DB76">
+    <End Type="ShopPAModel.Users" Role="Users" Multiplicity="1">
+      <OnDelete Action="Cascade" />
+    </End>
+    <End Type="ShopPAModel.passwordreset" Role="passwordreset" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Users">
+        <PropertyRef Name="UserID" />
+      </Principal>
+      <Dependent Role="passwordreset">
+        <PropertyRef Name="userid" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+</Schema>

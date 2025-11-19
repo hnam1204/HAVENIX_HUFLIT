@@ -1,0 +1,647 @@
+﻿@model hnam.Models.Orders
+@using hnam.Models
+@{
+    ViewBag.Title = "Chi Tiết Đơn Hàng #" + Model.OrderID;
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-4 mb-5">
+    <!-- HEADER -->
+    <div class="page-header">
+        <h2>Chi Tiết Đơn Hàng #@Model.OrderID</h2>
+        <p class="order-date">@Model.OrderDate.Value.ToString("dd/MM/yyyy HH:mm")</p>
+    </div>
+
+    <div class="row">
+        <!-- LEFT COLUMN -->
+        <div class="col-lg-8">
+            <!-- THÔNG TIN KHÁCH HÀNG -->
+            <div class="info-card">
+                <h5 class="card-title">Thông tin khách hàng</h5>
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="info-row"><span class="label">Họ tên:</span><span class="value">@(Model.CustomerName ?? "Không có")</span></div>
+                        <div class="info-row"><span class="label">Email:</span><span class="value">@(Model.Email ?? "Không có")</span></div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="info-row"><span class="label">Số điện thoại:</span><span class="value">@(Model.Phone ?? "Không có")</span></div>
+                        <div class="info-row"><span class="label">Địa chỉ:</span><span class="value">@(Model.Address ?? "Không có")</span></div>
+                    </div>
+                </div>
+                @if (!string.IsNullOrEmpty(Model.Note))
+                {
+                    <div class="info-row mt-3">
+                        <span class="label">Ghi chú:</span>
+                        <div class="note-box">@Model.Note</div>
+                    </div>
+                }
+            </div>
+
+            <!-- DANH SÁCH SẢN PHẨM – ẢNH HIỂN THỊ ĐÚNG 100% -->
+            <div class="info-card">
+                <h5 class="card-title">Sản phẩm đã đặt</h5>
+                @{
+                    var details = ViewBag.Details as List<OrderDetailViewModel>;
+                }
+                @if (details != null && details.Any())
+                {
+                    <div class="products-list">
+                        @foreach (var item in details)
+                        {
+                            // Fix ảnh hoàn hảo – không dùng @{ } lồng trong foreach
+                            string imgUrl = "~/Content/Images/Products/no-image.png";
+                            if (!string.IsNullOrWhiteSpace(item.ImageURL))
+                            {
+                                string temp = item.ImageURL.Trim();
+                                if (temp.StartsWith("http", StringComparison.OrdinalIgnoreCase))
+                                {
+                                    imgUrl = temp;
+                                }
+                                else if (!temp.StartsWith("~/") && !temp.StartsWith("/"))
+                                {
+                                    imgUrl = "~/Content/Images/Products/" + temp;
+                                }
+                                else
+                                {
+                                    imgUrl = temp;
+                                }
+                            }
+
+                            <div class="product-item">
+                                <img src="@Url.Content(imgUrl)"
+                                     alt="@item.ProductName"
+                                     onerror="this.onerror=null;this.src='@Url.Content("~/Content/Images/Products/no-image.png")';" />
+                                <div class="product-info">
+                                    <div class="product-name">@item.ProductName</div>
+                                    <div class="product-meta">
+                                        <span>SL: @item.Quantity</span>
+                                        <span>@String.Format("{0:N0} ₫", item.Price)</span>
+                                    </div>
+                                </div>
+                                <div class="product-total">@String.Format("{0:N0} ₫", item.Total)</div>
+                            </div>
+                        }
+                    </div>
+                }
+                else
+                {
+                    <p class="text-center text-muted py-4">Không có sản phẩm</p>
+                }
+            </div>
+        </div>
+
+        <!-- RIGHT COLUMN -->
+        <div class="col-lg-4">
+            <!-- THÔNG TIN ĐƠN HÀNG -->
+            <div class="info-card">
+                <h5 class="card-title">Thông tin đơn hàng</h5>
+                <div class="info-row"><span class="label">Mã đơn:</span><span class="value">#@Model.OrderID</span></div>
+                <div class="info-row"><span class="label">Mã KH:</span><span class="value">#@Model.UserID</span></div>
+                <div class="info-row">
+                    <span class="label">Phương thức thanh toán:</span>
+                    <span class="value">
+                        @{
+                            var payment = Model.PaymentMethod;
+                            if (string.IsNullOrEmpty(payment))
+                            {
+                                payment = "Thanh toán khi nhận hàng (COD)";
+                            }
+                            else
+                            {
+                                switch (payment.Trim().ToUpper())
+                                {
+                                    case "COD":
+                                    case "TIENMAT":
+                                        payment = "Thanh toán khi nhận hàng (COD)";
+                                        break;
+                                    case "BANK":
+                                    case "CHUYENKHOAN":
+                                        payment = "Chuyển khoản ngân hàng";
+                                        break;
+                                }
+                            }
+                        }
+                        @payment
+                    </span>
+                </div>
+                <div class="info-row">
+                    <span class="label">Trạng thái:</span>
+                    @{
+                        var statusClass = "badge-secondary";
+                        switch (Model.Status)
+                        {
+                            case "Pending": case "Chờ xử lý": statusClass = "badge-warning"; break;
+                            case "Processing": case "Đang xử lý": statusClass = "badge-info"; break;
+                            case "Shipping": case "Đang giao": statusClass = "badge-primary"; break;
+                            case "Completed": case "Delivered": case "Đã giao": case "Paid": statusClass = "badge-success"; break;
+                            case "Cancelled": case "Đã hủy": statusClass = "badge-danger"; break;
+                        }
+                    }
+                    <span class="status-badge @statusClass">@Model.Status</span>
+                </div>
+            </div>
+
+            <!-- TỔNG TIỀN -->
+            <div class="info-card total-card">
+                <div class="total-row"><span>Tạm tính:</span><span>@String.Format("{0:N0} ₫", Model.TotalAmount)</span></div>
+                <div class="total-row"><span>Phí vận chuyển:</span><span class="text-success">Miễn phí</span></div>
+                <div class="total-divider"></div>
+                <div class="total-final"><span>Tổng cộng:</span><span>@String.Format("{0:N0} ₫", Model.TotalAmount)</span></div>
+            </div>
+
+            <!-- CẬP NHẬT TRẠNG THÁI -->
+            <div class="info-card">
+                <h5 class="card-title">Cập nhật trạng thái</h5>
+                <form action="@Url.Action("UpdateStatus", "Admin")" method="post">
+                    @Html.AntiForgeryToken()
+                    <input type="hidden" name="id" value="@Model.OrderID" />
+                    <select name="status" class="form-select mb-3">
+                        <option value="Chờ xử lý" @(Model.Status == "Chờ xử lý" || Model.Status == "Pending" ? "selected" : "")>Chờ xử lý</option>
+                        <option value="Đang xử lý" @(Model.Status == "Đang xử lý" || Model.Status == "Processing" ? "selected" : "")>Đang xử lý</option>
+                        <option value="Đang giao" @(Model.Status == "Đang giao" || Model.Status == "Shipping" ? "selected" : "")>Đang giao</option>
+                        <option value="Đã giao" @(Model.Status == "Đã giao" || Model.Status == "Delivered" || Model.Status == "Completed" ? "selected" : "")>Đã giao</option>
+                        <option value="Đã hủy" @(Model.Status == "Đã hủy" || Model.Status == "Cancelled" ? "selected" : "")>Đã hủy</option>
+                    </select>
+                    <button type="submit" class="btn btn-primary w-100">Cập nhật trạng thái</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- ACTION BUTTONS -->
+    <div class="action-buttons">
+        <a href="@Url.Action("Orders", "Admin")" class="btn btn-secondary">← Quay lại</a>
+        <button onclick="window.print()" class="btn btn-success">⎙ In đơn hàng</button>
+    </div>
+</div>
+
+<!-- GIỮ NGUYÊN 100% CSS GỐC CỦA BẠN (KHÔNG THAY ĐỔI DÙ CHỈ 1 DẤU CÁCH) -->
+<style>
+    /* Page Header */
+    .page-header {
+        text-align: center;
+        margin-bottom: 2rem;
+        padding-bottom: 1rem;
+        border-bottom: 2px solid #e0e0e0;
+    }
+
+        .page-header h2 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #2c3e50;
+            margin-bottom: 0.5rem;
+        }
+
+    .order-date {
+        color: #6c757d;
+        font-size: 0.95rem;
+        margin: 0;
+    }
+    /* Info Card */
+    .info-card {
+        background: #fff;
+        border: 1px solid #e0e0e0;
+        border-radius: 8px;
+        padding: 1.5rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .card-title {
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: #2c3e50;
+        margin-bottom: 1rem;
+        padding-bottom: 0.75rem;
+        border-bottom: 2px solid #3498db;
+    }
+    /* Info Row */
+    .info-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 0.75rem 0;
+        border-bottom: 1px solid #f0f0f0;
+    }
+
+        .info-row:last-child {
+            border-bottom: none;
+        }
+
+        .info-row .label {
+            font-weight: 600;
+            color: #6c757d;
+            font-size: 0.9rem;
+        }
+
+        .info-row .value {
+            color: #2c3e50;
+            font-size: 0.95rem;
+            text-align: right;
+        }
+    /* Note Box */
+    .note-box {
+        background: #fff3cd;
+        padding: 0.75rem;
+        border-radius: 5px;
+        color: #856404;
+        font-size: 0.9rem;
+        margin-top: 0.5rem;
+    }
+    /* Status Badge */
+    .status-badge {
+        padding: 0.4rem 0.8rem;
+        border-radius: 15px;
+        font-size: 0.85rem;
+        font-weight: 600;
+    }
+
+    .badge-warning {
+        background: #fff3cd;
+        color: #856404;
+    }
+
+    .badge-info {
+        background: #d1ecf1;
+        color: #0c5460;
+    }
+
+    .badge-primary {
+        background: #cfe2ff;
+        color: #084298;
+    }
+
+    .badge-success {
+        background: #d1e7dd;
+        color: #0f5132;
+    }
+
+    .badge-danger {
+        background: #f8d7da;
+        color: #842029;
+    }
+
+    .badge-secondary {
+        background: #e2e3e5;
+        color: #41464b;
+    }
+    /* Products List */
+    .products-list {
+        max-height: 500px;
+        overflow-y: auto;
+    }
+
+    .product-item {
+        display: flex;
+        align-items: center;
+        padding: 1rem;
+        border-bottom: 1px solid #f0f0f0;
+    }
+
+        .product-item:last-child {
+            border-bottom: none;
+        }
+
+        .product-item:hover {
+            background: #f8f9fa;
+        }
+
+        .product-item img {
+            width: 70px;
+            height: 70px;
+            object-fit: cover;
+            border-radius: 5px;
+            border: 1px solid #e0e0e0;
+            margin-right: 1rem;
+        }
+
+    .product-info {
+        flex: 1;
+    }
+
+    .product-name {
+        font-weight: 600;
+        color: #2c3e50;
+        margin-bottom: 0.25rem;
+        font-size: 0.95rem;
+    }
+
+    .product-meta {
+        display: flex;
+        gap: 1rem;
+        font-size: 0.85rem;
+        color: #6c757d;
+    }
+
+    .product-total {
+        font-weight: 700;
+        color: #27ae60;
+        font-size: 1rem;
+        margin-left: 1rem;
+    }
+    /* Total Card */
+    .total-card {
+        background: #f8f9fa;
+    }
+
+    .total-row {
+        display: flex;
+        justify-content: space-between;
+        padding: 0.75rem 0;
+        font-size: 0.95rem;
+    }
+
+    .total-divider {
+        height: 1px;
+        background: #dee2e6;
+        margin: 0.5rem 0;
+    }
+
+    .total-final {
+        display: flex;
+        justify-content: space-between;
+        padding: 0.75rem 0;
+        font-size: 1.1rem;
+        font-weight: 700;
+        color: #27ae60;
+    }
+    /* Form */
+    .form-select {
+        padding: 0.6rem;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        font-size: 0.95rem;
+    }
+
+        .form-select:focus {
+            outline: none;
+            border-color: #3498db;
+            box-shadow: 0 0 0 0.2rem rgba(52, 152, 219, 0.25);
+        }
+    /* Buttons */
+    .action-buttons {
+        text-align: center;
+        margin-top: 2rem;
+        padding-top: 1.5rem;
+        border-top: 2px solid #e0e0e0;
+    }
+
+    .btn {
+        padding: 0.6rem 1.5rem;
+        margin: 0 0.5rem;
+        border: none;
+        border-radius: 5px;
+        font-size: 0.95rem;
+        font-weight: 500;
+        cursor: pointer;
+        text-decoration *
+
+    {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        background: #f5f5f5;
+    }
+
+    .dashboard-container {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 1.5rem;
+    }
+    /* Header */
+    .dashboard-header {
+        text-align: center;
+        margin-bottom: 1.5rem;
+    }
+
+        .dashboard-header h1 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 0.375rem;
+        }
+
+        .dashboard-header p {
+            color: #6b7280;
+            font-size: 0.875rem;
+        }
+    /* Stats Grid */
+    .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .stat-card {
+        background: white;
+        border-radius: 6px;
+        padding: 1.25rem;
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        border: 1px solid #f3f4f6;
+    }
+
+    .stat-icon {
+        width: 48px;
+        height: 48px;
+        border-radius: 6px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.25rem;
+        flex-shrink: 0;
+    }
+
+    .stat-icon-users {
+        background: #dbeafe;
+        color: #1e40af;
+    }
+
+    .stat-icon-products {
+        background: #fef3c7;
+        color: #92400e;
+    }
+
+    .stat-icon-orders {
+        background: #e0e7ff;
+        color: #4338ca;
+    }
+
+    .stat-icon-revenue {
+        background: #d1fae5;
+        color: #065f46;
+    }
+
+    .stat-content h3 {
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: #1a1a1a;
+        margin-bottom: 0.125rem;
+    }
+
+    .stat-content p {
+        color: #6b7280;
+        font-size: 0.8125rem;
+    }
+    /* Section Header */
+    .section-header {
+        margin-bottom: 1rem;
+    }
+
+        .section-header h2 {
+            font-size: 1.125rem;
+            font-weight: 600;
+            color: #1a1a1a;
+        }
+    /* Actions Grid */
+    .actions-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .action-card {
+        background: white;
+        border-radius: 6px;
+        padding: 1.5rem 1rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.625rem;
+        text-decoration: none;
+        color: white;
+        transition: all 0.2s;
+        box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        border: 1px solid rgba(255,255,255,0.1);
+    }
+
+        .action-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .action-card i {
+            font-size: 1.5rem;
+        }
+
+        .action-card span {
+            font-size: 0.875rem;
+            font-weight: 500;
+            text-align: center;
+        }
+
+    .action-users {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    }
+
+    .action-products {
+        background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    }
+
+    .action-orders {
+        background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    }
+
+    .action-catalog {
+        background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+    }
+
+    .action-logout {
+        background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+    }
+    /* Alerts */
+    .alert {
+        padding: 0.875rem 1rem;
+        border-radius: 6px;
+        margin-bottom: 1.5rem;
+        display: flex;
+        align-items: center;
+        gap: 0.625rem;
+        font-size: 0.875rem;
+    }
+
+        .alert i {
+            font-size: 1.125rem;
+        }
+
+    .alert-success {
+        background: #d1fae5;
+        color: #065f46;
+        border: 1px solid #a7f3d0;
+    }
+
+    .alert-error {
+        background: #fee2e2;
+        color: #991b1b;
+        border: 1px solid #fecaca;
+    }
+    /* Chart Section */
+    .chart-section {
+        background: white;
+        border-radius: 6px;
+        padding: 1.25rem;
+        box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        border: 1px solid #f3f4f6;
+        margin-bottom: 1.5rem;
+    }
+
+        .chart-section h3 {
+            font-size: 1rem;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 1rem;
+        }
+
+    .chart-wrapper {
+        position: relative;
+        height: 350px;
+    }
+    /* Responsive */
+    @@media (max-width: 1024px) {
+        .stats-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .actions-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @@media (max-width: 768px) {
+        .dashboard-container {
+            padding: 1rem;
+        }
+
+        .dashboard-header h1 {
+            font-size: 1.25rem;
+        }
+
+        .stats-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .stat-card {
+            padding: 1rem;
+        }
+
+        .stat-icon {
+            width: 40px;
+            height: 40px;
+            font-size: 1.125rem;
+        }
+
+        .stat-content h3 {
+            font-size: 1.25rem;
+        }
+
+        .actions-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>

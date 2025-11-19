@@ -1,0 +1,306 @@
+﻿@model hnam.Models.Products
+@{
+    ViewBag.Title = "Chi tiết sản phẩm";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="product-container">
+    <div class="product-content">
+        <!-- Product Image -->
+        <div class="product-image-section">
+            @{
+                var imgPath = string.IsNullOrEmpty(Model.ImageURL)
+                    ? Url.Content("~/Content/Images/no-image.png")
+                    : (Model.ImageURL.StartsWith("/Content/Images/Products/", StringComparison.OrdinalIgnoreCase)
+                        ? Url.Content(Model.ImageURL)
+                        : Url.Content("~/Content/Images/Products/" + Model.ImageURL));
+            }
+            <img src="@imgPath" alt="@Model.ProductName" class="product-image"
+                 onerror="this.onerror=null;this.src='@Url.Content("~/Content/Images/no-image.png")';" />
+        </div>
+
+        <!-- Product Info -->
+        <div class="product-info-section">
+            <h1 class="product-name">@Model.ProductName</h1>
+            <div class="product-price">@Model.Price.ToString("N0")₫</div>
+
+            <!-- Size Selection -->
+            <div class="product-option">
+                <label class="option-label">Kích thước</label>
+                <div class="size-buttons">
+                    <button class="size-btn active" data-size="M">M</button>
+                    <button class="size-btn" data-size="L">L</button>
+                    <button class="size-btn" data-size="XL">XL</button>
+                </div>
+            </div>
+
+            <!-- Add to Cart -->
+            <button class="btn-add-cart" onclick="addToCart(@Model.ProductID)">
+                </i> Thêm vào giỏ hàng
+            </button>
+
+            <!-- Description -->
+            <div class="product-description">
+                <h3>Mô tả sản phẩm</h3>
+                <div class="description-text">
+                    @if (!string.IsNullOrEmpty(Model.Description))
+                    {
+                        <p>@Html.Raw(Model.Description.Replace("\n", "<br />"))</p>
+                    }
+                    else
+                    {
+                        <p class="text-muted">Không có mô tả cho sản phẩm này.</p>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+@section Scripts {
+    <script>
+        document.addEventListener("DOMContentLoaded", function () {
+            const sizeButtons = document.querySelectorAll(".size-btn");
+            let selectedSize = "M";
+
+            sizeButtons.forEach(btn => {
+                btn.addEventListener("click", () => {
+                    sizeButtons.forEach(b => b.classList.remove("active"));
+                    btn.classList.add("active");
+                    selectedSize = btn.dataset.size;
+                });
+            });
+
+            window.addToCart = function (id) {
+                fetch('/Cart/AddToCart', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+                    body: `id=${id}&size=${encodeURIComponent(selectedSize)}`
+                })
+                    .then(res => res.json())
+                    .then(data => {
+                        if (data.success) {
+                            alert(`Đã thêm sản phẩm (Size ${selectedSize}) vào giỏ hàng!`);
+                            const cartCount = document.getElementById("cartCount");
+                            if (cartCount && data.totalItems) {
+                                cartCount.textContent = data.totalItems;
+                            }
+                        } else {
+                            alert("Không thể thêm vào giỏ hàng!");
+                        }
+                    })
+                    .catch(err => console.error("Lỗi khi thêm giỏ hàng:", err));
+            };
+        });
+    </script>
+}
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #fafbfc;
+}
+
+.product-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 1.5rem;
+}
+
+.product-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    background: white;
+    border-radius: 6px;
+    padding: 2rem;
+    box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+    border: 1px solid #f3f4f6;
+}
+
+/* Image Section */
+.product-image-section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.product-image {
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    border-radius: 6px;
+    border: 1px solid #e5e7eb;
+    object-fit: cover;
+}
+
+/* Info Section */
+.product-info-section {
+    display: flex;
+    flex-direction: column;
+}
+
+.product-name {
+    font-size: 1.75rem;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 1rem;
+    line-height: 1.3;
+}
+
+.product-price {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #dc2626;
+    margin-bottom: 2rem;
+}
+
+/* Options */
+.product-option {
+    margin-bottom: 2rem;
+}
+
+.option-label {
+    display: block;
+    font-size: 0.875rem;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.size-buttons {
+    display: flex;
+    gap: 0.75rem;
+    flex-wrap: wrap;
+}
+
+.size-btn {
+    padding: 0.625rem 1.5rem;
+    border: 1px solid #e5e7eb;
+    border-radius: 4px;
+    background: white;
+    color: #374151;
+    font-size: 0.875rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.size-btn:hover {
+    border-color: #3b82f6;
+    background: #f8fafc;
+}
+
+.size-btn.active {
+    background: #3b82f6;
+    color: white;
+    border-color: #3b82f6;
+}
+
+/* Add to Cart Button */
+.btn-add-cart {
+    width: 100%;
+    padding: 0.875rem 1.5rem;
+    background: #dc2626;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 0.9375rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    margin-bottom: 2rem;
+}
+
+.btn-add-cart:hover {
+    background: #ff0000;
+}
+
+.btn-add-cart i {
+    font-size: 1rem;
+}
+
+/* Description */
+.product-description {
+    border-top: 1px solid #e5e7eb;
+    padding-top: 2rem;
+}
+
+.product-description h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #1a1a1a;
+    margin-bottom: 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.description-text {
+    font-size: 0.875rem;
+    line-height: 1.6;
+    color: #475569;
+}
+
+.description-text p {
+    margin-bottom: 0.75rem;
+}
+
+.description-text .text-muted {
+    color: #94a3b8;
+    font-style: italic;
+}
+
+/* Responsive */
+@@media (max-width: 1024px) {
+    .product-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+}
+
+@@media (max-width: 768px) {
+    .product-container {
+        padding: 1rem;
+    }
+
+    .product-content {
+        padding: 1.5rem;
+    }
+
+    .product-name {
+        font-size: 1.5rem;
+    }
+
+    .product-price {
+        font-size: 1.25rem;
+    }
+
+    .size-buttons {
+        justify-content: flex-start;
+    }
+}
+
+@@media (max-width: 480px) {
+    .size-buttons {
+        width: 100%;
+    }
+
+    .size-btn {
+        flex: 1;
+        text-align: center;
+    }
+}
+</style>

@@ -1,0 +1,63 @@
+﻿@model hnam.Models.Orders
+@{
+    ViewBag.Title = "Chỉnh Sửa Đơn Hàng #" + Model.OrderID;
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-4">
+    <h2 class="text-center mb-4">✏️ Chỉnh Sửa Đơn Hàng #@Model.OrderID</h2>
+
+    <div class="card shadow-lg border-0 p-4">
+        @using (Html.BeginForm("EditOrder", "Admin", FormMethod.Post))
+        {
+            @Html.AntiForgeryToken()
+            @Html.HiddenFor(m => m.OrderID)
+
+            <div class="row">
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Họ tên khách hàng</label>
+                    @Html.TextBoxFor(m => m.CustomerName, new { @class = "form-control", placeholder = "Nhập họ tên" })
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Email</label>
+                    @Html.TextBoxFor(m => m.Email, new { @class = "form-control", placeholder = "Nhập email" })
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Số điện thoại</label>
+                    @Html.TextBoxFor(m => m.Phone, new { @class = "form-control", placeholder = "Nhập số điện thoại" })
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Địa chỉ</label>
+                    @Html.TextBoxFor(m => m.Address, new { @class = "form-control", placeholder = "Nhập địa chỉ giao hàng" })
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Trạng thái đơn hàng</label>
+                    @Html.DropDownListFor(m => m.Status, (SelectList)ViewBag.StatusList, "-- Chọn trạng thái --", new { @class = "form-select" })
+                </div>
+
+                <div class="col-md-6 mb-3">
+                    <label class="form-label">Phương thức thanh toán</label>
+                    @Html.TextBoxFor(m => m.PaymentMethod, new { @class = "form-control", placeholder = "VD: COD, Chuyển khoản..." })
+                </div>
+
+                <div class="col-12 mb-3">
+                    <label class="form-label">Ghi chú</label>
+                    @Html.TextAreaFor(m => m.Note, 5, 50, new { @class = "form-control", placeholder = "Nhập ghi chú cho đơn hàng (tùy chọn)" })
+                </div>
+            </div>
+
+            <div class="text-center mt-3">
+                <button type="submit" class="btn btn-success px-4">
+                    <i class="fas fa-save me-2"></i> Lưu thay đổi
+                </button>
+                <a href="@Url.Action("Orders", "Admin")" class="btn btn-secondary ms-2 px-4">
+                    <i class="fas fa-arrow-left me-2"></i> Quay lại
+                </a>
+            </div>
+        }
+    </div>
+</div>

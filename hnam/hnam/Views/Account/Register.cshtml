@@ -1,0 +1,121 @@
+﻿@{
+    ViewBag.Title = "Đăng ký tài khoản";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<main class="account-container">
+    <h1 class="form-title">📝 Đăng ký tài khoản mới</h1>
+
+    @if (ViewBag.Error != null)
+    {
+        <div class="alert alert-danger">@ViewBag.Error</div>
+    }
+
+    <form method="post" action="@Url.Action("Register", "Account")" class="account-form">
+        @Html.AntiForgeryToken()
+
+        <div class="form-group">
+            <label>Họ và tên</label>
+            <input type="text" name="fullname" class="form-control" placeholder="Nhập họ và tên" required />
+        </div>
+
+        <div class="form-group">
+            <label>Số điện thoại</label>
+            <input type="text" name="phone" class="form-control" placeholder="Nhập số điện thoại" required />
+        </div>
+
+        <div class="form-group">
+            <label>Địa chỉ</label>
+            <input type="text" name="address" class="form-control" placeholder="Nhập địa chỉ giao hàng" required />
+        </div>
+
+        <div class="form-group">
+            <label>Thành phố</label>
+            <input type="text" name="city" class="form-control" placeholder="Nhập thành phố" required />
+        </div>
+
+        <div class="form-group">
+            <label>Gmail</label>
+            <input type="email" name="email" class="form-control" placeholder="example@gmail.com" required />
+        </div>
+
+        <div class="form-group">
+            <label>Mật khẩu</label>
+            <input type="password" name="password" class="form-control" placeholder="Nhập mật khẩu" required />
+        </div>
+
+        <div class="form-group">
+            <label>Xác nhận mật khẩu</label>
+            <input type="password" name="confirmPassword" class="form-control" placeholder="Nhập lại mật khẩu" required />
+        </div>
+
+        <div class="form-group">
+            <label>Phương thức thanh toán mặc định</label>
+            <select name="paymentMethod" class="form-control">
+                <option value="Thanh toán tiền mặt">💵 Thanh toán tiền mặt khi nhận hàng</option>
+                <option value="Chuyển khoản ngân hàng">🏦 Chuyển khoản ngân hàng</option>
+            </select>
+        </div>
+
+        <button type="submit" class="btn-submit">Đăng ký</button>
+
+        <p class="form-note">
+            Đã có tài khoản? <a href="@Url.Action("Login", "Account")">Đăng nhập ngay</a>
+        </p>
+    </form>
+</main>
+
+<style>
+    .account-container {
+        max-width: 500px;
+        margin: 50px auto;
+        padding: 30px;
+        background: #fff;
+        border-radius: 12px;
+        box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    .form-title {
+        text-align: center;
+        font-weight: 700;
+        margin-bottom: 25px;
+    }
+
+    .form-group {
+        margin-bottom: 18px;
+    }
+
+    label {
+        font-weight: 600;
+        display: block;
+        margin-bottom: 6px;
+    }
+
+    .form-control {
+        width: 100%;
+        padding: 10px;
+        border-radius: 8px;
+        border: 1px solid #ddd;
+    }
+
+    .btn-submit {
+        width: 100%;
+        padding: 12px;
+        background: linear-gradient(135deg, #667eea, #764ba2);
+        color: #fff;
+        font-weight: bold;
+        border: none;
+        border-radius: 8px;
+        transition: 0.3s;
+    }
+
+        .btn-submit:hover {
+            opacity: 0.9;
+            transform: translateY(-2px);
+        }
+
+    .form-note {
+        text-align: center;
+        margin-top: 15px;
+    }
+</style>

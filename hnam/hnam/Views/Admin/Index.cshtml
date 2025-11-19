@@ -1,0 +1,369 @@
+﻿@model dynamic
+@{
+    ViewBag.Title = "Admin Dashboard";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="dashboard-container">
+    <!-- Header -->
+    <div class="dashboard-header">
+        <h1>🚀 Bảng Điều Khiển Admin</h1>
+        <p>Chào mừng! Quản lý hệ thống của bạn.</p>
+    </div>
+
+    <!-- Stats Grid -->
+    <div class="stats-grid">
+        <div class="stat-card">
+            <div class="stat-icon stat-icon-users"><i class="fas fa-users"></i></div>
+            <div class="stat-content">
+                <h3>@ViewBag.TotalUsers</h3>
+                <p>Tổng Users</p>
+            </div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-icon stat-icon-products"><i class="fas fa-box"></i></div>
+            <div class="stat-content">
+                <h3>@ViewBag.TotalProducts</h3>
+                <p>Sản Phẩm</p>
+            </div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-icon stat-icon-orders"><i class="fas fa-shopping-cart"></i></div>
+            <div class="stat-content">
+                <h3>@ViewBag.TotalOrders</h3>
+                <p>Đơn Hàng</p>
+            </div>
+        </div>
+        <div class="stat-card">
+            <div class="stat-icon stat-icon-revenue"><i class="fas fa-dollar-sign"></i></div>
+            <div class="stat-content">
+                <h3>@String.Format("{0:N0}₫", ViewBag.TotalRevenue)</h3>
+                <p>Doanh Thu</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quick Actions -->
+    <div class="section-header"><h2>⚡ Hành Động Nhanh</h2></div>
+    <div class="actions-grid">
+        <a href="@Url.Action("Users", "Admin")" class="action-card action-users"><i class="fas fa-users"></i><span>Quản Lý Users</span></a>
+        <a href="@Url.Action("CreateProduct", "Admin")" class="action-card action-products"><i class="fas fa-plus-circle"></i><span>Thêm Sản Phẩm</span></a>
+        <a href="@Url.Action("Orders", "Admin")" class="action-card action-orders"><i class="fas fa-file-invoice"></i><span>Đơn Hàng</span></a>
+        <a href="@Url.Action("Products", "Admin")" class="action-card action-catalog"><i class="fas fa-box-open"></i><span>Danh Mục SP</span></a>
+        <a href="@Url.Action("Logout", "Account")" class="action-card action-logout" onclick="return confirm('Bạn có chắc muốn đăng xuất?');">
+            <i class="fas fa-sign-out-alt"></i><span>Đăng Xuất</span>
+        </a>
+    </div>
+
+    <!-- Alerts -->
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success"><i class="fas fa-check-circle"></i> @TempData["Success"]</div>
+    }
+    @if (TempData["Error"] != null)
+    {
+        <div class="alert alert-error"><i class="fas fa-exclamation-circle"></i> @TempData["Error"]</div>
+    }
+
+    <!-- Chỉ giữ lại 1 biểu đồ cột duy nhất -->
+    <div class="chart-section">
+        <h3>📊 Doanh Thu 7 Ngày Gần Nhất</h3>
+        <div class="chart-wrapper">
+            <canvas id="revenueBarChart"></canvas>
+        </div>
+    </div>
+</div>
+
+<!-- Font Awesome & Chart.js -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+      crossorigin="anonymous" referrerpolicy="no-referrer" />
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<!-- TOÀN BỘ CSS GỐC CỦA BẠN (ĐÃ ĐƯỢC BỌC TRONG THẺ <style>) -->
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        background: #f5f5f5;
+    }
+
+    .dashboard-container {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 1.5rem;
+    }
+    /* Header */
+    .dashboard-header {
+        text-align: center;
+        margin-bottom: 1.5rem;
+    }
+
+        .dashboard-header h1 {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 0.375rem;
+        }
+
+        .dashboard-header p {
+            color: #6b7280;
+            font-size: 0.875rem;
+        }
+    /* Stats Grid */
+    .stats-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        gap: 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .stat-card {
+        background: white;
+        border-radius: 6px;
+        padding: 1.25rem;
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+        box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        border: 1px solid #f3f4f6;
+    }
+
+    .stat-icon {
+        width: 48px;
+        height: 48px;
+        border-radius: 6px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 1.25rem;
+        flex-shrink: 0;
+    }
+
+    .stat-icon-users {
+        background: #dbeafe;
+        color: #1e40af;
+    }
+
+    .stat-icon-products {
+        background: #fef3c7;
+        color: #92400e;
+    }
+
+    .stat-icon-orders {
+        background: #e0e7ff;
+        color: #4338ca;
+    }
+
+    .stat-icon-revenue {
+        background: #d1fae5;
+        color: #065f46;
+    }
+
+    .stat-content h3 {
+        font-size: 1.5rem;
+        font-weight: 700;
+        color: #1a1a1a;
+        margin-bottom: 0.125rem;
+    }
+
+    .stat-content p {
+        color: #6b7280;
+        font-size: 0.8125rem;
+    }
+    /* Section Header */
+    .section-header {
+        margin-bottom: 1rem;
+    }
+
+        .section-header h2 {
+            font-size: 1.125rem;
+            font-weight: 600;
+            color: #1a1a1a;
+        }
+    /* Actions Grid */
+    .actions-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+        gap: 1rem;
+        margin-bottom: 1.5rem;
+    }
+
+    .action-card {
+        background: white;
+        border-radius: 6px;
+        padding: 1.5rem 1rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 0.625rem;
+        text-decoration: none;
+        color: white;
+        transition: all 0.2s;
+        box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        border: 1px solid rgba(255,255,255,0.1);
+    }
+
+        .action-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        .action-card i {
+            font-size: 1.5rem;
+        }
+
+        .action-card span {
+            font-size: 0.875rem;
+            font-weight: 500;
+            text-align: center;
+        }
+
+    .action-users {
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    }
+
+    .action-products {
+        background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+    }
+
+    .action-orders {
+        background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);
+    }
+
+    .action-catalog {
+        background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);
+    }
+
+    .action-logout {
+        background: linear-gradient(135deg, #fa709a 0%, #fee140 100%);
+    }
+    /* Alerts */
+    .alert {
+        padding: 0.875rem 1rem;
+        border-radius: 6px;
+        margin-bottom: 1.5rem;
+        display: flex;
+        align-items: center;
+        gap: 0.625rem;
+        font-size: 0.875rem;
+    }
+
+        .alert i {
+            font-size: 1.125rem;
+        }
+
+    .alert-success {
+        background: #d1fae5;
+        color: #065f46;
+        border: 1px solid #a7f3d0;
+    }
+
+    .alert-error {
+        background: #fee2e2;
+        color: #991b1b;
+        border: 1px solid #fecaca;
+    }
+    /* Chart Section */
+    .chart-section {
+        background: white;
+        border-radius: 6px;
+        padding: 1.25rem;
+        box-shadow: 0 1px 2px rgba(0,0,0,0.05);
+        border: 1px solid #f3f4f6;
+        margin-bottom: 1.5rem;
+    }
+
+        .chart-section h3 {
+            font-size: 1rem;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 1rem;
+        }
+
+    .chart-wrapper {
+        position: relative;
+        height: 350px;
+    }
+    /* Responsive */
+    @@media (max-width: 1024px) {
+        .stats-grid, .actions-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @@media (max-width: 768px) {
+        .dashboard-container {
+            padding: 1rem;
+        }
+
+        .dashboard-header h1 {
+            font-size: 1.25rem;
+        }
+
+        .stats-grid, .actions-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .stat-card {
+            padding: 1rem;
+        }
+
+        .stat-icon {
+            width: 40px;
+            height: 40px;
+            font-size: 1.125rem;
+        }
+
+        .stat-content h3 {
+            font-size: 1.25rem;
+        }
+    }
+</style>
+<!-- Chỉ 1 biểu đồ cột duy nhất - đẹp và rõ ràng -->
+<script>
+    const labels = @Html.Raw(ViewBag.MonthLabels);
+    const revenue = @Html.Raw(ViewBag.RevenueValues);
+
+    const ctx = document.getElementById('revenueBarChart').getContext('2d');
+    new Chart(ctx, {
+        type: 'bar',
+        data: {
+            labels: labels,
+            datasets: [{
+                label: 'Doanh Thu (VNĐ)',
+                data: revenue,
+                backgroundColor: 'rgba(34, 197, 94, 0.85)',
+                borderColor: '#16a34a',
+                borderWidth: 2,
+                borderRadius: 8,
+                borderSkipped: false,
+                barThickness: 30
+            }]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+                legend: { position: 'top', labels: { font: { size: 14 } } },
+                tooltip: {
+                    callbacks: {
+                        label: ctx => 'Doanh thu: ' + new Intl.NumberFormat('vi-VN', { style: 'currency', currency: 'VND' }).format(ctx.parsed.y)
+                    }
+                }
+            },
+            scales: {
+                y: {
+                    beginAtZero: true,
+                    ticks: {
+                        callback: value => new Intl.NumberFormat('vi-VN').format(value) + ' ₫'
+                    }
+                }
+            }
+        }
+    });
+</script>

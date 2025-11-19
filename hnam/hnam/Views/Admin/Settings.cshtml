@@ -1,0 +1,180 @@
+﻿@{
+    ViewBag.Title = "Cài Đặt Hệ Thống";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    var s = ViewBag.Settings;
+}
+
+<div class="settings-container">
+    <h1>⚙️ Cài Đặt Hệ Thống</h1>
+
+    @if (TempData["SuccessMessage"] != null)
+    {
+        <div class="alert alert-success">
+            <i class="fas fa-check-circle"></i>
+            @TempData["SuccessMessage"]
+            <button type="button" class="btn-close" onclick="closeAlert(this)">&times;</button>
+        </div>
+    }
+
+    <form action="@Url.Action("Settings", "Admin")" method="post" class="settings-form">
+        @Html.AntiForgeryToken()
+
+        <div class="form-group">
+            <label for="StoreName">Tên cửa hàng</label>
+            <input type="text" id="StoreName" name="StoreName" value="@s.StoreName" required />
+        </div>
+
+        <div class="form-group">
+            <label for="Email">Email liên hệ</label>
+            <input type="email" id="Email" name="Email" value="@s.Email" required />
+        </div>
+
+        <div class="form-group">
+            <label for="Phone">Số điện thoại</label>
+            <input type="text" id="Phone" name="Phone" value="@s.Phone" required />
+        </div>
+
+        <div class="form-group">
+            <label for="Address">Địa chỉ</label>
+            <input type="text" id="Address" name="Address" value="@s.Address" required />
+        </div>
+
+        <div class="form-group">
+            <label for="Description">Mô tả ngắn</label>
+            <textarea id="Description" name="Description" rows="4">@s.Description</textarea>
+        </div>
+
+        <div class="btn-actions">
+            <button type="submit" class="btn-primary">💾 Lưu thay đổi</button>
+            <a href="@Url.Action("Index", "Admin")" class="btn-secondary">← Quay lại</a>
+        </div>
+    </form>
+</div>
+
+<style>
+    .settings-container {
+        max-width: 800px;
+        margin: 40px auto;
+        background: #fff;
+        padding: 30px 40px;
+        border-radius: 12px;
+        box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        font-family: 'Montserrat', sans-serif;
+    }
+
+    .settings-container h1 {
+        font-size: 26px;
+        font-weight: 700;
+        margin-bottom: 25px;
+        color: #1a1a1a;
+        text-align: center;
+    }
+
+    .form-group {
+        margin-bottom: 20px;
+    }
+
+        .form-group label {
+            display: block;
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 8px;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1px solid #ddd;
+            border-radius: 6px;
+            font-size: 15px;
+            transition: border-color 0.2s ease;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #2563eb;
+            box-shadow: 0 0 0 2px rgba(37,99,235,0.2);
+        }
+
+    .btn-actions {
+        text-align: center;
+        margin-top: 25px;
+    }
+
+    .btn-primary,
+    .btn-secondary {
+        display: inline-block;
+        padding: 12px 24px;
+        border: none;
+        border-radius: 8px;
+        font-weight: 600;
+        text-decoration: none;
+        cursor: pointer;
+        transition: all 0.3s ease;
+    }
+
+    .btn-primary {
+        background: #2563eb;
+        color: white;
+        margin-right: 10px;
+    }
+
+    .btn-primary:hover {
+        background: #1d4ed8;
+        transform: translateY(-2px);
+    }
+
+    .btn-secondary {
+        background: #e2e8f0;
+        color: #1e293b;
+    }
+
+    .btn-secondary:hover {
+        background: #cbd5e1;
+        transform: translateY(-2px);
+    }
+
+    /* Alert box (xịn) */
+    .alert {
+        margin-bottom: 20px;
+        padding: 16px 20px;
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-weight: 600;
+        background: #d1e7dd;
+        color: #0f5132;
+        border: 1px solid #badbcc;
+        animation: fadeIn 0.3s ease-in-out;
+    }
+
+    .btn-close {
+        margin-left: auto;
+        font-size: 20px;
+        background: none;
+        border: none;
+        cursor: pointer;
+        color: inherit;
+        opacity: 0.6;
+    }
+
+    .btn-close:hover {
+        opacity: 1;
+    }
+
+    @@keyframes fadeIn {
+        from { opacity: 0; transform: translateY(-10px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+</style>
+
+<script>
+    function closeAlert(button) {
+        const alert = button.closest('.alert');
+        alert.style.opacity = '0';
+        setTimeout(() => alert.remove(), 300);
+    }
+</script>

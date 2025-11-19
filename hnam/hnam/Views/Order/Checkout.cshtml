@@ -1,0 +1,21 @@
+﻿@{
+    ViewBag.Title = "Thanh toán";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<link href="~/Content/cart.css" rel="stylesheet" />
+
+<main class="checkout-container">
+    <h1>Thông tin giao hàng</h1>
+
+    <form action="@Url.Action("Checkout", "Order")" method="post">
+        @Html.AntiForgeryToken()
+        <input type="text" name="name" placeholder="Họ và tên" required />
+        <input type="email" name="email" placeholder="Email" required />
+        <input type="tel" name="phone" placeholder="Số điện thoại" required />
+        <input type="text" name="address" placeholder="Địa chỉ giao hàng" required />
+        <textarea name="note" placeholder="Ghi chú thêm (nếu có)"></textarea>
+
+        <button type="submit" class="btn-checkout">Xác nhận đặt hàng</button>
+    </form>
+</main>

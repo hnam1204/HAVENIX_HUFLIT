@@ -1,0 +1,478 @@
+﻿@model IEnumerable<hnam.Models.Orders>
+@{
+    ViewBag.Title = "Quản Lý Đơn Hàng";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+    int stt = ((ViewBag.Page ?? 1) - 1) * (ViewBag.PageSize ?? 10) + 1;
+}
+
+<div class="orders-container">
+    <div class="orders-header">
+        <a href="@Url.Action("Index", "Admin")" class="btn-back">
+            <i class="fas fa-arrow-left"></i> Quay lại
+        </a>
+        <h1>📦 Quản Lý Đơn Hàng</h1>
+    </div>
+
+    <!-- Search Bar -->
+    <div class="search-section">
+        <form method="get" action="@Url.Action("Orders", "Admin")">
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" name="search" value="@ViewBag.Search"
+                       placeholder="Tìm kiếm theo mã đơn, tên khách hàng..." />
+                <button type="submit" class="search-btn">Tìm kiếm</button>
+            </div>
+        </form>
+    </div>
+
+    <!-- Orders Table -->
+    <div class="orders-table">
+        <table>
+            <thead>
+                <tr>
+                    <th>#</th>
+                    <th>Mã ĐH</th>
+                    <th>Khách hàng</th>
+                    <th>Email</th>
+                    <th>Tổng tiền</th>
+                    <th>Trạng thái</th>
+                    <th>Ngày đặt</th>
+                    <th>Thao tác</th>
+                </tr>
+            </thead>
+            <tbody>
+                @if (Model != null && Model.Any())
+                {
+                    foreach (var order in Model)
+                    {
+                        string statusText = "Đã Giao Hàng";
+                        string statusClass = "status-secondary";
+
+                        if (order.Status == "Pending" || order.Status == "Chờ xử lý")
+                        {
+                            statusText = "Chờ xử lý";
+                            statusClass = "status-warning";
+                        }
+                        else if (order.Status == "Confirmed" || order.Status == "Đã xác nhận")
+                        {
+                            statusText = "Đã xác nhận";
+                            statusClass = "status-info";
+                        }
+                        else if (order.Status == "Shipping" || order.Status == "Đang giao")
+                        {
+                            statusText = "Đang giao";
+                            statusClass = "status-primary";
+                        }
+                        else if (order.Status == "Completed" || order.Status == "Hoàn tất")
+                        {
+                            statusText = "Hoàn tất";
+                            statusClass = "status-success";
+                        }
+                        else if (order.Status == "Cancelled" || order.Status == "Đã hủy")
+                        {
+                            statusText = "Đã hủy";
+                            statusClass = "status-danger";
+                        }
+                        <tr>
+                            <td>@stt</td>
+                            <td><span class="order-id">#@order.OrderID</span></td>
+                            <td>
+                                <div class="customer-info">
+                                    <div>@(order.CustomerName ?? order.Users.UserName ?? "Không rõ")</div>
+                                    @if (!string.IsNullOrEmpty(order.Phone))
+                                    {
+                                        <small>@order.Phone</small>
+                                    }
+                                </div>
+                            </td>
+                            <td>@(order.Email ?? order.Users.Email ?? "N/A")</td>
+                            <td><span class="price">@String.Format("{0:N0}₫", order.TotalAmount ?? 0)</span></td>
+                            <td><span class="status @statusClass">@statusText</span></td>
+                            <td>@(order.OrderDate.Value.ToString("dd/MM/yyyy HH:mm") ?? "N/A")</td>
+                            <td>
+                                <div class="actions">
+                                    <a href="@Url.Action("DetailsOrder", "Admin", new { id = order.OrderID })"
+                                       class="btn-action btn-view" title="Chi tiết">
+                                        <i class="fas fa-eye"></i>
+                                    </a>
+                                    <form action="@Url.Action("DeleteOrder", "Admin")" method="post">
+                                        @Html.AntiForgeryToken()
+                                        <input type="hidden" name="id" value="@order.OrderID" />
+                                        <button type="submit" class="btn-action btn-delete"
+                                                onclick="return confirm('Xác nhận xóa đơn hàng này?');" title="Xóa">
+                                            <i class="fas fa-trash"></i>
+                                        </button>
+                                    </form>
+                                </div>
+                            </td>
+                        </tr>
+                        stt++;
+                    }
+                }
+                else
+                {
+                    <tr>
+                        <td colspan="8" class="empty-state">
+                            <i class="fas fa-inbox"></i>
+                            <p>Chưa có đơn hàng nào</p>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    <!-- Pagination -->
+    @if (ViewBag.TotalCount > ViewBag.PageSize)
+    {
+        int totalPages = (int)Math.Ceiling((double)ViewBag.TotalCount / ViewBag.PageSize);
+        <div class="pagination">
+            @for (int i = 1; i <= totalPages; i++)
+            {
+                <a href="@Url.Action("Orders", new { page = i, search = ViewBag.Search })"
+                   class="page-link @(i == ViewBag.Page ? "active" : "")">@i</a>
+            }
+        </div>
+    }
+</div>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    .orders-container {
+        max-width: 1400px;
+        margin: 2rem auto;
+        padding: 0 1.5rem;
+    }
+
+    .orders-header {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        position: relative;
+        margin-bottom: 2rem;
+        min-height: 50px;
+    }
+
+        .orders-header h1 {
+            font-size: 1.75rem;
+            font-weight: 700;
+            color: #1a1a1a;
+        }
+
+    /* Back Button */
+    .btn-back {
+        position: absolute;
+        left: 0;
+        background: #3b82f6;
+        color: white;
+        padding: 0.5rem 1rem;
+        border-radius: 4px;
+        font-size: 0.875rem;
+        font-weight: 500;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        transition: all 0.2s;
+    }
+
+        .btn-back:hover {
+            background: #2563eb;
+        }
+
+        .btn-back i {
+            font-size: 0.875rem;
+        }
+
+    /* Search Section */
+    .search-section {
+        margin-bottom: 1.5rem;
+    }
+
+    .search-box {
+        display: flex;
+        align-items: center;
+        background: white;
+        border: 1px solid #e0e0e0;
+        border-radius: 8px;
+        padding: 0.5rem 1rem;
+        gap: 0.75rem;
+    }
+
+        .search-box i {
+            color: #666;
+            font-size: 1rem;
+        }
+
+        .search-box input {
+            flex: 1;
+            border: none;
+            outline: none;
+            font-size: 0.95rem;
+            color: #333;
+        }
+
+            .search-box input::placeholder {
+                color: #999;
+            }
+
+    .search-btn {
+        background: #2563eb;
+        color: white;
+        border: none;
+        padding: 0.5rem 1.5rem;
+        border-radius: 6px;
+        font-size: 0.9rem;
+        font-weight: 500;
+        cursor: pointer;
+        transition: background 0.2s;
+    }
+
+        .search-btn:hover {
+            background: #1d4ed8;
+        }
+
+    /* Table */
+    .orders-table {
+        background: white;
+        border-radius: 12px;
+        overflow: hidden;
+        box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+    }
+
+    thead {
+        background: #f8fafc;
+    }
+
+    th {
+        padding: 1rem 0.75rem;
+        text-align: left;
+        font-size: 0.85rem;
+        font-weight: 600;
+        color: #475569;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        border-bottom: 1px solid #e2e8f0;
+    }
+
+    td {
+        padding: 1rem 0.75rem;
+        font-size: 0.9rem;
+        color: #334155;
+        border-bottom: 1px solid #f1f5f9;
+    }
+
+    tbody tr:hover {
+        background: #f8fafc;
+    }
+
+    tbody tr:last-child td {
+        border-bottom: none;
+    }
+
+    .order-id {
+        font-weight: 600;
+        color: #2563eb;
+    }
+
+    .customer-info div {
+        font-weight: 500;
+        color: #1e293b;
+    }
+
+    .customer-info small {
+        color: #64748b;
+        font-size: 0.8rem;
+    }
+
+    .price {
+        font-weight: 600;
+        color: #059669;
+    }
+
+    /* Status Badges */
+    .status {
+        display: inline-block;
+        padding: 0.35rem 0.75rem;
+        border-radius: 6px;
+        font-size: 0.8rem;
+        font-weight: 600;
+        text-transform: uppercase;
+        letter-spacing: 0.3px;
+    }
+
+    .status-warning {
+        background: #fef3c7;
+        color: #92400e;
+    }
+
+    .status-info {
+        background: #dbeafe;
+        color: #1e40af;
+    }
+
+    .status-primary {
+        background: #e0e7ff;
+        color: #4338ca;
+    }
+
+    .status-success {
+        background: #d1fae5;
+        color: #065f46;
+    }
+
+    .status-danger {
+        background: #fee2e2;
+        color: #991b1b;
+    }
+
+    .status-secondary {
+        background: #f1f5f9;
+        color: #475569;
+    }
+
+    /* Actions */
+    .actions {
+        display: flex;
+        gap: 0.5rem;
+    }
+
+        .actions form {
+            display: inline;
+        }
+
+    .btn-action {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        width: 36px;
+        height: 36px;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: all 0.2s;
+        text-decoration: none;
+    }
+
+    .btn-view {
+        background: #dbeafe;
+        color: #1e40af;
+    }
+
+        .btn-view:hover {
+            background: #bfdbfe;
+        }
+
+    .btn-delete {
+        background: #fee2e2;
+        color: #991b1b;
+    }
+
+        .btn-delete:hover {
+            background: #fecaca;
+        }
+
+    /* Empty State */
+    .empty-state {
+        text-align: center;
+        padding: 3rem 1rem !important;
+        color: #94a3b8;
+    }
+
+        .empty-state i {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            opacity: 0.5;
+        }
+
+        .empty-state p {
+            font-size: 1rem;
+            margin: 0;
+        }
+
+    /* Pagination */
+    .pagination {
+        display: flex;
+        justify-content: center;
+        gap: 0.5rem;
+        margin-top: 2rem;
+    }
+
+    .page-link {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 40px;
+        height: 40px;
+        background: white;
+        border: 1px solid #e2e8f0;
+        border-radius: 6px;
+        color: #475569;
+        text-decoration: none;
+        font-weight: 500;
+        transition: all 0.2s;
+    }
+
+        .page-link:hover {
+            background: #f8fafc;
+            border-color: #cbd5e1;
+        }
+
+        .page-link.active {
+            background: #2563eb;
+            color: white;
+            border-color: #2563eb;
+        }
+
+    /* Responsive */
+    @@media (max-width: 768px) {
+        .orders-container {
+            padding: 0 1rem;
+        }
+
+        .orders-header h1 {
+            font-size: 1.5rem;
+        }
+
+        .search-box {
+            flex-wrap: wrap;
+        }
+
+        .search-btn {
+            width: 100%;
+        }
+
+        .orders-table {
+            overflow-x: auto;
+        }
+
+        table {
+            min-width: 800px;
+        }
+
+        th, td {
+            padding: 0.75rem 0.5rem;
+            font-size: 0.85rem;
+        }
+
+        .actions {
+            flex-direction: column;
+            gap: 0.25rem;
+        }
+
+        .btn-action {
+            width: 100%;
+        }
+    }
+</style>

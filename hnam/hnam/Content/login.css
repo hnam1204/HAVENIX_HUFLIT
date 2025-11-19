@@ -1,0 +1,61 @@
+﻿.auth-container {
+    max-width: 450px;
+    margin: 100px auto;
+    padding: 40px 50px;
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+}
+
+    .auth-container h2 {
+        font-size: 26px;
+        font-weight: 700;
+        margin-bottom: 25px;
+        color: #333;
+    }
+
+    .auth-container form {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .auth-container label {
+        text-align: left;
+        font-weight: 600;
+        color: #444;
+        font-size: 14px;
+    }
+
+    .auth-container input,
+    .auth-container select {
+        padding: 12px;
+        border-radius: 8px;
+        border: 1px solid #ccc;
+        font-size: 15px;
+        transition: border 0.3s;
+    }
+
+        .auth-container input:focus,
+        .auth-container select:focus {
+            border-color: #667eea;
+            outline: none;
+        }
+
+.btn-primary {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: #fff;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+    .btn-primary:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 6px 18px rgba(118, 75, 162, 0.4);
+    }

@@ -1,0 +1,85 @@
+﻿@model hnam.Models.Products
+@{
+    ViewBag.Title = "Chi tiết sản phẩm";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="container mt-4">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 class="mb-0">🔍 Chi tiết sản phẩm</h2>
+        <a href="@Url.Action("Products", "Admin")" class="btn btn-secondary">
+            <i class="fas fa-arrow-left me-1"></i> Quay lại danh sách
+        </a>
+    </div>
+
+    <div class="card shadow-lg border-0 rounded-3 overflow-hidden">
+        <div class="row g-0">
+            <!-- Ảnh -->
+            <div class="col-md-5 text-center bg-light p-4">
+                <img src="@Url.Content(Model.ImageURL)" alt="@Model.ProductName"
+                     class="img-fluid rounded shadow-sm"
+                     style="max-height:400px; object-fit:contain;" />
+            </div>
+
+            <!-- Thông tin -->
+            <div class="col-md-7 p-4">
+                <h3 class="fw-bold mb-3">@Model.ProductName</h3>
+                <p class="text-muted mb-3">@Model.Description</p>
+
+                <h4 class="text-success fw-bold mb-4">
+                    💰 @String.Format("{0:N0} VNĐ", Model.Price)
+                </h4>
+
+                <ul class="list-unstyled mb-4">
+                    <li><strong>Mã sản phẩm:</strong> @Model.ProductID</li>
+                    <li><strong>Ngày tạo:</strong> @Model.CreatedAt.Value.ToString("dd/MM/yyyy")</li>
+                    <li><strong>Cập nhật:</strong> @Model.UpdatedAt?.ToString("dd/MM/yyyy")</li>
+                </ul>
+
+                <a href="@Url.Action("EditProduct", "Admin", new { id = Model.ProductID })"
+                   class="btn btn-warning text-white px-4 me-2">
+                    <i class="fas fa-edit me-1"></i> Chỉnh sửa
+                </a>
+                <a href="@Url.Action("Products", "Admin")" class="btn btn-outline-secondary px-4">
+                    <i class="fas fa-list me-1"></i> Danh sách
+                </a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- FontAwesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+<style>
+    body {
+        background-color: #f8f9fa;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    h2 {
+        font-weight: 700;
+        color: #0d6efd;
+    }
+
+    .card {
+        border-radius: 20px;
+        transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+        }
+
+    .btn-warning {
+        background: linear-gradient(135deg, #ffc107, #fd7e14);
+        border: none;
+        border-radius: 10px;
+    }
+
+    .btn-outline-secondary {
+        border-radius: 10px;
+        border: 2px solid #6c757d;
+    }
+</style>

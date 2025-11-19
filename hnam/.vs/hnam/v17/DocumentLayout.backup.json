@@ -1,0 +1,1002 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|d:\\n\u0103m 2\\l\u1EADp tr\u00ECnh web\\d\u1EF1 \u00E1n cu\u1ED1i k\u1EF3 web\\c# hv\\hnam\\hnam\\views\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\views\\account\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|d:\\n\u0103m 2\\l\u1EADp tr\u00ECnh web\\d\u1EF1 \u00E1n cu\u1ED1i k\u1EF3 web\\c# hv\\hnam\\hnam\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|d:\\n\u0103m 2\\l\u1EADp tr\u00ECnh web\\d\u1EF1 \u00E1n cu\u1ED1i k\u1EF3 web\\c# hv\\hnam\\hnam\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\views\\account\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|d:\\n\u0103m 2\\l\u1EADp tr\u00ECnh web\\d\u1EF1 \u00E1n cu\u1ED1i k\u1EF3 web\\c# hv\\hnam\\hnam\\views\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\views\\account\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\models\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\models\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|d:\\n\u0103m 2\\l\u1EADp tr\u00ECnh web\\d\u1EF1 \u00E1n cu\u1ED1i k\u1EF3 web\\c# hv\\hnam\\hnam\\models\\passwordreset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\models\\passwordreset.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|d:\\n\u0103m 2\\l\u1EADp tr\u00ECnh web\\d\u1EF1 \u00E1n cu\u1ED1i k\u1EF3 web\\c# hv\\hnam\\hnam\\models\\hnam.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\models\\hnam.context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\models\\hnam.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\models\\hnam.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\models\\hnam.edmx.diagram||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\models\\hnam.edmx.diagram||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\models\\hnam.tt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\models\\hnam.tt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|d:\\n\u0103m 2\\l\u1EADp tr\u00ECnh web\\d\u1EF1 \u00E1n cu\u1ED1i k\u1EF3 web\\c# hv\\hnam\\hnam\\models\\adminactivitylog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\models\\adminactivitylog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|d:\\n\u0103m 2\\l\u1EADp tr\u00ECnh web\\d\u1EF1 \u00E1n cu\u1ED1i k\u1EF3 web\\c# hv\\hnam\\hnam\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|d:\\n\u0103m 2\\l\u1EADp tr\u00ECnh web\\d\u1EF1 \u00E1n cu\u1ED1i k\u1EF3 web\\c# hv\\hnam\\hnam\\models\\cartitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\models\\cartitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|d:\\n\u0103m 2\\l\u1EADp tr\u00ECnh web\\d\u1EF1 \u00E1n cu\u1ED1i k\u1EF3 web\\c# hv\\hnam\\hnam\\models\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\models\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\models\\hnam.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\models\\hnam.edmx||{C99AEA30-8E36-4515-B76F-496F5A48A6AA}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\models\\userinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\models\\userinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|d:\\n\u0103m 2\\l\u1EADp tr\u00ECnh web\\d\u1EF1 \u00E1n cu\u1ED1i k\u1EF3 web\\c# hv\\hnam\\hnam\\models\\vw_adminorderoverview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\models\\vw_adminorderoverview.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|d:\\n\u0103m 2\\l\u1EADp tr\u00ECnh web\\d\u1EF1 \u00E1n cu\u1ED1i k\u1EF3 web\\c# hv\\hnam\\hnam\\models\\vw_adminproductsales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\models\\vw_adminproductsales.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\models\\orderdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\models\\orderdetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\views\\admin\\edituser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\views\\admin\\edituser.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\views\\admin\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\views\\admin\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\views\\admin\\orders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|d:\\n\u0103m 2\\l\u1EADp tr\u00ECnh web\\d\u1EF1 \u00E1n cu\u1ED1i k\u1EF3 web\\c# hv\\hnam\\hnam\\views\\admin\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\views\\admin\\products.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\views\\admin\\settings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\views\\admin\\settings.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\views\\admin\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\views\\admin\\users.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\views\\cart\\thankyou.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\views\\cart\\thankyou.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\views\\home\\returnpolicy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\views\\home\\returnpolicy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\views\\home\\shippingpolicy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\views\\home\\shippingpolicy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\views\\product\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\views\\product\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\content\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\content\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\content\\product.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\content\\product.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|d:\\n\u0103m 2\\l\u1EADp tr\u00ECnh web\\d\u1EF1 \u00E1n cu\u1ED1i k\u1EF3 web\\c# hv\\hnam\\hnam\\content\\cart.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\content\\cart.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\models\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\views\\admin\\detailsorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\views\\admin\\detailsorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\views\\admin\\detailsproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\views\\admin\\detailsproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\views\\admin\\editorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\views\\admin\\editorder.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\models\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\models\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\models\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\views\\home\\paymentpolicy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\views\\home\\paymentpolicy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\views\\home\\inspectionpolicy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\views\\home\\inspectionpolicy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\app_start\\routeconfig.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\views\\admin\\editproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\views\\admin\\editproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\models\\orderhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\models\\orderhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\models\\orderdetailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\models\\orderdetailviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\models\\accountviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\models\\accountviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\views\\admin\\createproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\views\\admin\\createproduct.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\content\\admin.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\content\\admin.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\views\\account\\myprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\views\\account\\myprofile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{58CF2388-A7ED-4CDC-93AA-FCDE90EEC864}|hnam\\hnam.csproj|solutionrelative:hnam\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ResetPassword.cshtml",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Account\\ResetPassword.cshtml",
+              "RelativeDocumentMoniker": "hnam\\Views\\Account\\ResetPassword.cshtml",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Account\\ResetPassword.cshtml",
+              "RelativeToolTip": "hnam\\Views\\Account\\ResetPassword.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-19T10:50:12.196Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ForgotPassword.cshtml",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Account\\ForgotPassword.cshtml",
+              "RelativeDocumentMoniker": "hnam\\Views\\Account\\ForgotPassword.cshtml",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Account\\ForgotPassword.cshtml",
+              "RelativeToolTip": "hnam\\Views\\Account\\ForgotPassword.cshtml",
+              "ViewState": "AgIAAIUAAAAAAAAAAADwv4UAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-19T10:34:11.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "hnam\\Views\\Account\\Login.cshtml",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "hnam\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAAEoAAAAAAAAAAADwv1oAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-19T10:27:29.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "hnam\\Controllers\\AccountController.cs",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "hnam\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAACYBAAAAAAAAAAAAAC4BAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:14:33.404Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CartItems.cs",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\CartItems.cs",
+              "RelativeDocumentMoniker": "hnam\\Models\\CartItems.cs",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\CartItems.cs",
+              "RelativeToolTip": "hnam\\Models\\CartItems.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:07:27.41Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\Cart.cs",
+              "RelativeDocumentMoniker": "hnam\\Models\\Cart.cs",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\Cart.cs",
+              "RelativeToolTip": "hnam\\Models\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:07:46.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AdminActivityLog.cs",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\AdminActivityLog.cs",
+              "RelativeDocumentMoniker": "hnam\\Models\\AdminActivityLog.cs",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\AdminActivityLog.cs",
+              "RelativeToolTip": "hnam\\Models\\AdminActivityLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:07:45.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "category.cs",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\category.cs",
+              "RelativeDocumentMoniker": "hnam\\Models\\category.cs",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\category.cs",
+              "RelativeToolTip": "hnam\\Models\\category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T13:16:01.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "hnam.tt",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\hnam.tt",
+              "RelativeDocumentMoniker": "hnam\\Models\\hnam.tt",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\hnam.tt",
+              "RelativeToolTip": "hnam\\Models\\hnam.tt",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAAAD4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-11-15T01:15:44.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "hnam\\Models\\AppDbContext.cs",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\AppDbContext.cs",
+              "RelativeToolTip": "hnam\\Models\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T06:59:05.4Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Inventory.cs",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\Inventory.cs",
+              "RelativeDocumentMoniker": "hnam\\Models\\Inventory.cs",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\Inventory.cs",
+              "RelativeToolTip": "hnam\\Models\\Inventory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:09:12.627Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "passwordreset.cs",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\passwordreset.cs",
+              "RelativeDocumentMoniker": "hnam\\Models\\passwordreset.cs",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\passwordreset.cs",
+              "RelativeToolTip": "hnam\\Models\\passwordreset.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:09:38.532Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "hnam.Context.cs",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\hnam.Context.cs",
+              "RelativeDocumentMoniker": "hnam\\Models\\hnam.Context.cs",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\hnam.Context.cs",
+              "RelativeToolTip": "hnam\\Models\\hnam.Context.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAA2wCsAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:09:22.008Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "hnam\\Controllers\\AdminController.cs",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "hnam\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAAIICAAAAAAAAAAAAAJgCAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T06:41:29.193Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "hnam.edmx.diagram",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\hnam.edmx.diagram",
+              "RelativeDocumentMoniker": "hnam\\Models\\hnam.edmx.diagram",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\hnam.edmx.diagram",
+              "RelativeToolTip": "hnam\\Models\\hnam.edmx.diagram",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABYAAABwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2025-11-15T01:19:45.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "hnam.Designer.cs",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\hnam.Designer.cs",
+              "RelativeDocumentMoniker": "hnam\\Models\\hnam.Designer.cs",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\hnam.Designer.cs",
+              "RelativeToolTip": "hnam\\Models\\hnam.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:15:48.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "vw_AdminOrderOverview.cs",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\vw_AdminOrderOverview.cs",
+              "RelativeDocumentMoniker": "hnam\\Models\\vw_AdminOrderOverview.cs",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\vw_AdminOrderOverview.cs",
+              "RelativeToolTip": "hnam\\Models\\vw_AdminOrderOverview.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:07:43.744Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "hnam.edmx [Diagram1]",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\hnam.edmx",
+              "RelativeDocumentMoniker": "hnam\\Models\\hnam.edmx",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\hnam.edmx [Diagram1]",
+              "RelativeToolTip": "hnam\\Models\\hnam.edmx [Diagram1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001116|",
+              "WhenOpened": "2025-11-18T14:01:17.495Z",
+              "EditorCaption": " [Diagram1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "vw_AdminProductSales.cs",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\vw_AdminProductSales.cs",
+              "RelativeDocumentMoniker": "hnam\\Models\\vw_AdminProductSales.cs",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\vw_AdminProductSales.cs",
+              "RelativeToolTip": "hnam\\Models\\vw_AdminProductSales.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-19T10:07:42.936Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Orders.cshtml",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Admin\\Orders.cshtml",
+              "RelativeDocumentMoniker": "hnam\\Views\\Admin\\Orders.cshtml",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Admin\\Orders.cshtml",
+              "RelativeToolTip": "hnam\\Views\\Admin\\Orders.cshtml",
+              "ViewState": "AgIAALUBAAAAAAAAAADwv9MBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T14:31:37.612Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Products.cshtml",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Admin\\Products.cshtml",
+              "RelativeDocumentMoniker": "hnam\\Views\\Admin\\Products.cshtml",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Admin\\Products.cshtml",
+              "RelativeToolTip": "hnam\\Views\\Admin\\Products.cshtml",
+              "ViewState": "AgIAAIMBAAAAAAAAAADwv74BAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T14:05:15.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Admin\\Index.cshtml",
+              "RelativeDocumentMoniker": "hnam\\Views\\Admin\\Index.cshtml",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Admin\\Index.cshtml",
+              "RelativeToolTip": "hnam\\Views\\Admin\\Index.cshtml",
+              "ViewState": "AgIAADMBAAAAAAAAAADwv0YBAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-15T01:30:04.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "EditUser.cshtml",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Admin\\EditUser.cshtml",
+              "RelativeDocumentMoniker": "hnam\\Views\\Admin\\EditUser.cshtml",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Admin\\EditUser.cshtml",
+              "RelativeToolTip": "hnam\\Views\\Admin\\EditUser.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAADwvygAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T13:41:33.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UserInfo.cs",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\UserInfo.cs",
+              "RelativeDocumentMoniker": "hnam\\Models\\UserInfo.cs",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\UserInfo.cs",
+              "RelativeToolTip": "hnam\\Models\\UserInfo.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAzwBsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T13:43:36.589Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Users.cshtml",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Admin\\Users.cshtml",
+              "RelativeDocumentMoniker": "hnam\\Views\\Admin\\Users.cshtml",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Admin\\Users.cshtml",
+              "RelativeToolTip": "hnam\\Views\\Admin\\Users.cshtml",
+              "ViewState": "AgIAAIsBAAAAAAAAAADwv5wBAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-11T12:44:20.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "OrderDetails.cs",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\OrderDetails.cs",
+              "RelativeDocumentMoniker": "hnam\\Models\\OrderDetails.cs",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\OrderDetails.cs",
+              "RelativeToolTip": "hnam\\Models\\OrderDetails.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:44:27.393Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Settings.cshtml",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Admin\\Settings.cshtml",
+              "RelativeDocumentMoniker": "hnam\\Views\\Admin\\Settings.cshtml",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Admin\\Settings.cshtml",
+              "RelativeToolTip": "hnam\\Views\\Admin\\Settings.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAADAAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-15T07:27:17.263Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "hnam\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "hnam\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAHgAAAAAAAAAAAAAAB0AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T12:14:19.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ThankYou.cshtml",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Cart\\ThankYou.cshtml",
+              "RelativeDocumentMoniker": "hnam\\Views\\Cart\\ThankYou.cshtml",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Cart\\ThankYou.cshtml",
+              "RelativeToolTip": "hnam\\Views\\Cart\\ThankYou.cshtml",
+              "ViewState": "AgIAAEIAAAAAAAAAAADwvzEAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T12:57:45.798Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "ReturnPolicy.cshtml",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Home\\ReturnPolicy.cshtml",
+              "RelativeDocumentMoniker": "hnam\\Views\\Home\\ReturnPolicy.cshtml",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Home\\ReturnPolicy.cshtml",
+              "RelativeToolTip": "hnam\\Views\\Home\\ReturnPolicy.cshtml",
+              "ViewState": "AgIAADYAAAAAAAAAAAAAAFcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T12:02:06.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ShippingPolicy.cshtml",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Home\\ShippingPolicy.cshtml",
+              "RelativeDocumentMoniker": "hnam\\Views\\Home\\ShippingPolicy.cshtml",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Home\\ShippingPolicy.cshtml",
+              "RelativeToolTip": "hnam\\Views\\Home\\ShippingPolicy.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T12:02:13.375Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Product\\Details.cshtml",
+              "RelativeDocumentMoniker": "hnam\\Views\\Product\\Details.cshtml",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Product\\Details.cshtml",
+              "RelativeToolTip": "hnam\\Views\\Product\\Details.cshtml",
+              "ViewState": "AgIAAHYAAAAAAAAAAAAcwC8AAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T14:18:11.921Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Product\\Index.cshtml",
+              "RelativeDocumentMoniker": "hnam\\Views\\Product\\Index.cshtml",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Product\\Index.cshtml",
+              "RelativeToolTip": "hnam\\Views\\Product\\Index.cshtml",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAC4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T14:03:09.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "hnam\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "hnam\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABwAAAAAAAAAAAAcwCcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-15T07:53:08.371Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "style.css",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Content\\style.css",
+              "RelativeDocumentMoniker": "hnam\\Content\\style.css",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Content\\style.css",
+              "RelativeToolTip": "hnam\\Content\\style.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKcAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-18T12:37:29.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "product.css",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Content\\product.css",
+              "RelativeDocumentMoniker": "hnam\\Content\\product.css",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Content\\product.css",
+              "RelativeToolTip": "hnam\\Content\\product.css",
+              "ViewState": "AgIAALYAAAAAAAAAAAAAABEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-18T12:56:31.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "cart.css",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Content\\cart.css",
+              "RelativeDocumentMoniker": "hnam\\Content\\cart.css",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Content\\cart.css",
+              "RelativeToolTip": "hnam\\Content\\cart.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-19T09:56:19.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "Products.cs",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\Products.cs",
+              "RelativeDocumentMoniker": "hnam\\Models\\Products.cs",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\Products.cs",
+              "RelativeToolTip": "hnam\\Models\\Products.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB8AAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T15:30:39.126Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "hnam\\Controllers\\CartController.cs",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Controllers\\CartController.cs",
+              "RelativeToolTip": "hnam\\Controllers\\CartController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T03:24:32.923Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "hnam\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "hnam\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:26:29.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "DetailsOrder.cshtml",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Admin\\DetailsOrder.cshtml",
+              "RelativeDocumentMoniker": "hnam\\Views\\Admin\\DetailsOrder.cshtml",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Admin\\DetailsOrder.cshtml",
+              "RelativeToolTip": "hnam\\Views\\Admin\\DetailsOrder.cshtml",
+              "ViewState": "AgIAAIgAAAAAAAAAAADwv6cAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T15:12:13.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "DetailsProduct.cshtml",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Admin\\DetailsProduct.cshtml",
+              "RelativeDocumentMoniker": "hnam\\Views\\Admin\\DetailsProduct.cshtml",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Admin\\DetailsProduct.cshtml",
+              "RelativeToolTip": "hnam\\Views\\Admin\\DetailsProduct.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T12:30:18.658Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "EditOrder.cshtml",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Admin\\EditOrder.cshtml",
+              "RelativeDocumentMoniker": "hnam\\Views\\Admin\\EditOrder.cshtml",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Admin\\EditOrder.cshtml",
+              "RelativeToolTip": "hnam\\Views\\Admin\\EditOrder.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAB8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T15:15:01.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Users.cs",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\Users.cs",
+              "RelativeDocumentMoniker": "hnam\\Models\\Users.cs",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\Users.cs",
+              "RelativeToolTip": "hnam\\Models\\Users.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwB0AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T13:32:56.184Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "hnam\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "hnam\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAAwBgAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T12:41:37.923Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Orders.cs",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\Orders.cs",
+              "RelativeDocumentMoniker": "hnam\\Models\\Orders.cs",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\Orders.cs",
+              "RelativeToolTip": "hnam\\Models\\Orders.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCEAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T14:43:03.284Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "InspectionPolicy.cshtml",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Home\\InspectionPolicy.cshtml",
+              "RelativeDocumentMoniker": "hnam\\Views\\Home\\InspectionPolicy.cshtml",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Home\\InspectionPolicy.cshtml",
+              "RelativeToolTip": "hnam\\Views\\Home\\InspectionPolicy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T12:02:11.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "PaymentPolicy.cshtml",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Home\\PaymentPolicy.cshtml",
+              "RelativeDocumentMoniker": "hnam\\Views\\Home\\PaymentPolicy.cshtml",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Home\\PaymentPolicy.cshtml",
+              "RelativeToolTip": "hnam\\Views\\Home\\PaymentPolicy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACAAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T12:02:09.818Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "RouteConfig.cs",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\App_Start\\RouteConfig.cs",
+              "RelativeDocumentMoniker": "hnam\\App_Start\\RouteConfig.cs",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\App_Start\\RouteConfig.cs",
+              "RelativeToolTip": "hnam\\App_Start\\RouteConfig.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAABjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T05:58:28.612Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "EditProduct.cshtml",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Admin\\EditProduct.cshtml",
+              "RelativeDocumentMoniker": "hnam\\Views\\Admin\\EditProduct.cshtml",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Admin\\EditProduct.cshtml",
+              "RelativeToolTip": "hnam\\Views\\Admin\\EditProduct.cshtml",
+              "ViewState": "AgIAACMBAAAAAAAAAADwvz4BAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T14:07:07.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "OrderHistory.cs",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\OrderHistory.cs",
+              "RelativeDocumentMoniker": "hnam\\Models\\OrderHistory.cs",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\OrderHistory.cs",
+              "RelativeToolTip": "hnam\\Models\\OrderHistory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T01:05:42.283Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "OrderDetailViewModel.cs",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\OrderDetailViewModel.cs",
+              "RelativeDocumentMoniker": "hnam\\Models\\OrderDetailViewModel.cs",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\OrderDetailViewModel.cs",
+              "RelativeToolTip": "hnam\\Models\\OrderDetailViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-15T02:10:43.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "AccountViewModels.cs",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\AccountViewModels.cs",
+              "RelativeDocumentMoniker": "hnam\\Models\\AccountViewModels.cs",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Models\\AccountViewModels.cs",
+              "RelativeToolTip": "hnam\\Models\\AccountViewModels.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAADwv28AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T03:24:17.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "CreateProduct.cshtml",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Admin\\CreateProduct.cshtml",
+              "RelativeDocumentMoniker": "hnam\\Views\\Admin\\CreateProduct.cshtml",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Admin\\CreateProduct.cshtml",
+              "RelativeToolTip": "hnam\\Views\\Admin\\CreateProduct.cshtml",
+              "ViewState": "AgIAAMYAAAAAAAAAAADwv+IAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-14T14:24:22.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "hnam\\Views\\Account\\Register.cshtml",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "hnam\\Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAuwHcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-11T13:49:38.07Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "hnam\\Controllers\\OrderController.cs",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "hnam\\Controllers\\OrderController.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAAAswD4AAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T03:27:38.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "MyProfile.cshtml",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Account\\MyProfile.cshtml",
+              "RelativeDocumentMoniker": "hnam\\Views\\Account\\MyProfile.cshtml",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\Account\\MyProfile.cshtml",
+              "RelativeToolTip": "hnam\\Views\\Account\\MyProfile.cshtml",
+              "ViewState": "AgIAADMAAAAAAAAAAAAYwEUAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-10T03:07:43.069Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "admin.css",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Content\\admin.css",
+              "RelativeDocumentMoniker": "hnam\\Content\\admin.css",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Content\\admin.css",
+              "RelativeToolTip": "hnam\\Content\\admin.css",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAuwJYAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-11T07:39:06.329Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "hnam\\Views\\_ViewStart.cshtml",
+              "ToolTip": "D:\\N\u0102M 2\\L\u1EACP TR\u00CCNH WEB\\D\u1EF0 \u00C1N CU\u1ED0I K\u1EF2 WEB\\C# HV\\hnam\\hnam\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "hnam\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-11T12:34:10.041Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,332 @@
+﻿@model hnam.Models.Products
+@{
+    ViewBag.Title = "Chỉnh sửa sản phẩm";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="edit-product-container">
+    <div class="page-header">
+        <h1>Chỉnh sửa sản phẩm</h1>
+    </div>
+
+    @if (TempData["Success"] != null)
+    {
+        <div class="alert alert-success">@TempData["Success"]</div>
+    }
+    else if (TempData["Error"] != null)
+    {
+        <div class="alert alert-error">@TempData["Error"]</div>
+    }
+
+    @using (Html.BeginForm("EditProduct", "Admin", FormMethod.Post, new { enctype = "multipart/form-data", @class = "edit-form" }))
+    {
+        @Html.AntiForgeryToken()
+        @Html.HiddenFor(m => m.ProductID)
+
+        <div class="form-card">
+            <!-- Tên sản phẩm -->
+            <div class="form-group">
+                <label class="form-label">
+                    <i class="fas fa-tag"></i> Tên sản phẩm
+                </label>
+                @Html.TextBoxFor(m => m.ProductName, new { @class = "form-control", placeholder = "Nhập tên sản phẩm" })
+                @Html.ValidationMessageFor(m => m.ProductName, "", new { @class = "error-message" })
+            </div>
+
+            <!-- Mô tả -->
+            <div class="form-group">
+                <label class="form-label">
+                    <i class="fas fa-align-left"></i> Mô tả
+                </label>
+                @Html.TextAreaFor(m => m.Description, new { @class = "form-control", rows = 4, placeholder = "Nhập mô tả sản phẩm..." })
+                @Html.ValidationMessageFor(m => m.Description, "", new { @class = "error-message" })
+            </div>
+
+            <!-- Giá -->
+            <div class="form-group">
+                <label class="form-label">
+                    <i class="fas fa-dollar-sign"></i> Giá (VNĐ)
+                </label>
+                @Html.TextBoxFor(m => m.Price, new { @class = "form-control", type = "number", step = "1000", min = "0", placeholder = "Nhập giá" })
+                @Html.ValidationMessageFor(m => m.Price, "", new { @class = "error-message" })
+            </div>
+
+            <!-- Ảnh hiện tại -->
+            @{
+                string imgPath;
+                if (string.IsNullOrEmpty(Model.ImageURL))
+                {
+                    imgPath = Url.Content("~/Content/Images/Products/no-image.png");
+                }
+                else if (Model.ImageURL.StartsWith("http", StringComparison.OrdinalIgnoreCase))
+                {
+                    imgPath = Model.ImageURL;
+                }
+                else if (Model.ImageURL.StartsWith("/Content", StringComparison.OrdinalIgnoreCase))
+                {
+                    imgPath = Url.Content(Model.ImageURL);
+                }
+                else
+                {
+                    imgPath = Url.Content("~/Content/Images/Products/" + Model.ImageURL);
+                }
+            }
+
+            <div class="current-image">
+                <label class="form-label">Ảnh hiện tại:</label>
+                <img src="@imgPath" alt="@Model.ProductName" class="product-image" />
+            </div>
+
+            <!-- Ảnh mới -->
+            <div class="form-group">
+                <label class="form-label">
+                    <i class="fas fa-camera"></i> Ảnh mới (tùy chọn)
+                </label>
+                <input type="file" name="ImageFile" id="ImageFile" class="form-control" accept="image/*" />
+                <div id="preview" class="image-preview"></div>
+            </div>
+
+            <!-- Buttons -->
+            <div class="form-actions">
+                <a href="@Url.Action("Products", "Admin")" class="btn btn-secondary">
+                    <i class="fas fa-arrow-left"></i> Quay lại
+                </a>
+                <button type="submit" class="btn btn-primary">
+                    <i class="fas fa-save"></i> Lưu thay đổi
+                </button>
+            </div>
+        </div>
+    }
+</div>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+@section Scripts {
+    <script>
+        const imageInput = document.getElementById("ImageFile");
+        const preview = document.getElementById("preview");
+
+        imageInput.addEventListener("change", (e) => {
+            const file = e.target.files[0];
+            if (file) {
+                const reader = new FileReader();
+                reader.onload = (evt) => {
+                    preview.innerHTML = `
+                            <img src="${evt.target.result}" class="preview-img">
+                            <p class="preview-info">${file.name} (${(file.size / 1024).toFixed(1)} KB)</p>`;
+                };
+                reader.readAsDataURL(file);
+            } else {
+                preview.innerHTML = "";
+            }
+        });
+    </script>
+}
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.edit-product-container {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1.5rem;
+}
+
+.page-header h1 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin-bottom: 2rem;
+    text-align: center;
+}
+
+/* Alerts */
+.alert {
+    padding: 1rem 1.25rem;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+}
+
+.alert-success {
+    background: #d1fae5;
+    color: #065f46;
+    border: 1px solid #a7f3d0;
+}
+
+.alert-error {
+    background: #fee2e2;
+    color: #991b1b;
+    border: 1px solid #fecaca;
+}
+
+/* Form Card */
+.form-card {
+    background: white;
+    border-radius: 12px;
+    padding: 2rem;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+/* Form Groups */
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.form-label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: #334155;
+    margin-bottom: 0.5rem;
+}
+
+.form-label i {
+    margin-right: 0.5rem;
+    color: #2563eb;
+}
+
+.form-control {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    color: #334155;
+    transition: all 0.2s;
+}
+
+.form-control:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+textarea.form-control {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.form-control::placeholder {
+    color: #94a3b8;
+}
+
+.error-message {
+    display: block;
+    color: #dc2626;
+    font-size: 0.85rem;
+    margin-top: 0.25rem;
+}
+
+/* Current Image */
+.current-image {
+    margin-bottom: 1.5rem;
+    text-align: center;
+}
+
+.product-image {
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+    border: 1px solid #e2e8f0;
+    margin-top: 0.75rem;
+}
+
+/* Image Preview */
+.image-preview {
+    margin-top: 1rem;
+    text-align: center;
+}
+
+.preview-img {
+    max-width: 100%;
+    max-height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.preview-info {
+    margin-top: 0.5rem;
+    font-size: 0.85rem;
+    color: #64748b;
+}
+
+/* Form Actions */
+.form-actions {
+    display: flex;
+    gap: 1rem;
+    margin-top: 2rem;
+    justify-content: center;
+}
+
+.btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.75rem 2rem;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all 0.2s;
+    text-decoration: none;
+}
+
+.btn i {
+    font-size: 0.9rem;
+}
+
+.btn-secondary {
+    background: #64748b;
+    color: white;
+}
+
+.btn-secondary:hover {
+    background: #475569;
+}
+
+.btn-primary {
+    background: #2563eb;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #1d4ed8;
+}
+
+/* Responsive */
+@@media (max-width: 768px) {
+    .edit-product-container {
+        padding: 0 1rem;
+    }
+
+    .page-header h1 {
+        font-size: 1.5rem;
+    }
+
+    .form-card {
+        padding: 1.5rem;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .product-image {
+        width: 150px;
+        height: 150px;
+    }
+}
+</style>
